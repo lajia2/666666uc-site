@@ -26,8 +26,8 @@
       {{- with .Params.game -}}
         {{- $slug := lower (replace (replace . ":" "") " " "-") -}}
         {{- $slug = replace $slug "--" "-" -}}
-        {{- $hubRel := printf "static/images/hubs/%s.png" $slug -}}
-        {{- if fileExists $hubRel -}}{{- $hubCover = printf "/images/hubs/%s.png" $slug | relURL -}}{{- end -}}
+        {{- $hubRel := printf "static/images/hubs/%s.webp" $slug -}}
+        {{- if fileExists $hubRel -}}{{- $hubCover = printf "/images/hubs/%s.webp" $slug | relURL -}}{{- end -}}
       {{- end -}}
       {{- $gameName := .Params.game -}}
       {{- $guideCount := 0 -}}

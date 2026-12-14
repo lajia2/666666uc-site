@@ -7,9 +7,9 @@ games: ["Subnautica"]
 categories: ["Guides"]
 tags: ["Fragments", "Blueprints", "Locations"]
 author: "666666UC"
-cover: /images/covers/all-fragment-locations.png
-coverAlt: "Subnautica all fragment locations guide cover"
-imageCredit: "Original 666666UC graphic"
+cover: /images/covers/all-fragment-locations.webp
+coverAlt: "Subnautica official screenshot"
+imageCredit: "Screenshot via Steam storefront (Subnautica)"
 lastVerified: 2026-12-14
 platform: "PC / Console"
 version: "current build"
@@ -21,6 +21,9 @@ Fragments in Subnautica unlock almost every blueprint, and the useful answer is 
 
 ## Fragment quick table
 
+{{< figure src="/images/screenshots/all-fragment-locations/1.webp" alt="Subnautica underwater resource gathering" caption="Scan fragments biome by biome, starting in the Safe Shallows." >}}
+
+
 | Blueprint | Main biome | Typical depth | Risk |
 |---|---|---|---|
 | Scanner | Safe Shallows | 1–30 m | None |
@@ -31,6 +34,9 @@ Fragments in Subnautica unlock almost every blueprint, and the useful answer is 
 | Prawn Suit upgrades | Aurora, lava zones | 50–900 m | High |
 
 ## Early fragments: Scanner and Seaglide
+
+{{< figure src="/images/screenshots/all-fragment-locations/2.webp" alt="Subnautica glowy cave with resources" caption="Late fragments sit in deeper, more dangerous biomes." >}}
+
 
 The **Scanner** is your first priority. Its fragments are common in the Safe Shallows, so swim around the Lifepod and scan every fragment and lifeform you see. Each full scan unlocks the next blueprint tier.
 

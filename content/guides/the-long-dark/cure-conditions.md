@@ -7,9 +7,9 @@ games: ["The Long Dark"]
 categories: ["Guides"]
 tags: ["Survival", "Conditions", "Cures"]
 author: "666666UC"
-cover: /images/covers/cure-conditions.png
-coverAlt: "The Long Dark condition cures guide cover"
-imageCredit: "Original 666666UC graphic"
+cover: /images/covers/cure-conditions.webp
+coverAlt: "The Long Dark official screenshot"
+imageCredit: "Screenshot via Steam storefront (The Long Dark)"
 lastVerified: 2026-12-14
 platform: "PC / Console"
 version: "Survival Mode"
@@ -18,6 +18,9 @@ version: "Survival Mode"
 Most conditions in The Long Dark are manageable if you catch them early. The short answer: **treat a condition the moment it appears, because each one stacks penalties that make the next problem worse.** This table lists the common conditions, what causes them and the reliable cure.
 
 ## Condition cure table
+
+{{< figure src="/images/screenshots/cure-conditions/1.webp" alt="The Long Dark night in freezing woods" caption="Treatments matter less than preventing the condition in the first place." >}}
+
 
 | Condition | Cause | Reliable cure | Prevention |
 |---|---|---|---|
@@ -32,6 +35,9 @@ Most conditions in The Long Dark are manageable if you catch them early. The sho
 | Blood loss | Wounds | Bandage, then rest | Treat wounds immediately |
 
 ## How conditions stack
+
+{{< figure src="/images/screenshots/cure-conditions/2.webp" alt="The Long Dark crafting bench" caption="Craft remedies and warm clothing before you need them." >}}
+
 
 Conditions are dangerous in combination, not isolation. A sprained ankle slows you down, which extends exposure, which feeds hypothermia, which makes sleep less effective. Breaking the chain early is cheaper than treating three conditions at once.
 

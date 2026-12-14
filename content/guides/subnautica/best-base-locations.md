@@ -7,9 +7,9 @@ games: ["Subnautica"]
 categories: ["Best"]
 tags: ["Base", "Locations", "Building"]
 author: "666666UC"
-cover: /images/covers/best-base-locations.png
-coverAlt: "Subnautica best base locations guide cover"
-imageCredit: "Original 666666UC graphic"
+cover: /images/covers/best-base-locations.webp
+coverAlt: "Subnautica official screenshot"
+imageCredit: "Screenshot via Steam storefront (Subnautica)"
 lastVerified: 2026-12-14
 platform: "PC / Console"
 version: "current build"
@@ -18,6 +18,9 @@ version: "current build"
 The best Subnautica base spot depends on your stage: **early game near the Lifepod in the Safe Shallows, mid game on the edge of the Grassy Plateaus, late game near the deep biomes you are exploring.** This guide compares each option by depth, resource access and safety instead of naming a single winner.
 
 ## Base location table
+
+{{< figure src="/images/screenshots/best-base-locations/1.webp" alt="Subnautica multi-level underwater base" caption="A mid-game base on the Grassy Plateaus balances safety and access." >}}
+
 
 | Stage | Recommended biome | Depth | Why | Watch for |
 |---|---|---|---|---|
@@ -28,6 +31,9 @@ The best Subnautica base spot depends on your stage: **early game near the Lifep
 | Special | Near a Portal / thermal vent | Varies | Fast travel or free power | Requires advanced gear |
 
 ## Early base: Safe Shallows
+
+{{< figure src="/images/screenshots/best-base-locations/2.webp" alt="Subnautica base near cliff edge" caption="Build near the biomes you actually need to visit." >}}
+
 
 A solar-powered base in the Safe Shallows near your Lifepod is the simplest start. You get power from the surface, safety from depth, and a short swim to your starter resources. Its weakness is distance from mid-game materials, so plan to build a second base rather than expanding this one forever.
 

@@ -7,9 +7,9 @@ games: ["Fallout: New Vegas"]
 categories: ["Guides"]
 tags: ["Quests", "Companions", "Choices"]
 author: "666666UC"
-cover: /images/covers/companion-quests.png
-coverAlt: "Fallout New Vegas companion quests guide cover"
-imageCredit: "Original 666666UC graphic"
+cover: /images/covers/companion-quests.webp
+coverAlt: "Fallout: New Vegas official screenshot"
+imageCredit: "Screenshot via Steam storefront (Fallout: New Vegas)"
 lastVerified: 2026-12-14
 platform: "PC / Console"
 version: "current patched build"
@@ -20,6 +20,9 @@ Companion quests in Fallout: New Vegas are some of the most rewarding content in
 > Spoiler note: this page summarises quest outcomes at a high level. Individual choices are marked so you can avoid them if you want a clean playthrough.
 
 ## Companion quest table
+
+{{< figure src="/images/screenshots/companion-quests/1.webp" alt="Fallout New Vegas companion conversation" caption="Talk to companions after major story beats to advance their quests." >}}
+
 
 | Companion | Quest | Trigger | Main consequence |
 |---|---|---|---|
@@ -32,6 +35,9 @@ Companion quests in Fallout: New Vegas are some of the most rewarding content in
 | Charlene / Craig (faction) | Varies | Faction-driven | Largely fixed by faction choice |
 
 ## How to trigger companion quests reliably
+
+{{< figure src="/images/screenshots/companion-quests/2.webp" alt="Fallout New Vegas companions in combat" caption="Companions react to your faction reputation and choices." >}}
+
 
 1. **Keep the companion with you.** Personal quests often start only after a specific conversation while they are following you.
 2. **Watch reputation gates.** Boone, Veronica and Lilly in particular respond to your standing with their faction.

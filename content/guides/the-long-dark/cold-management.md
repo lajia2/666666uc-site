@@ -7,9 +7,9 @@ games: ["The Long Dark"]
 categories: ["Guides"]
 tags: ["Survival", "Cold", "Beginners"]
 author: "666666UC"
-cover: /images/covers/cold-management.png
-coverAlt: "The Long Dark cold management guide cover"
-imageCredit: "Original 666666UC graphic"
+cover: /images/covers/cold-management.webp
+coverAlt: "The Long Dark official screenshot"
+imageCredit: "Screenshot via Steam storefront (The Long Dark)"
 lastVerified: 2026-12-14
 platform: "PC / Console"
 version: "Survival Mode"
@@ -19,6 +19,9 @@ Cold in The Long Dark is a resource you spend, not a meter you wait to turn red.
 
 ## The warmth loop
 
+{{< figure src="/images/screenshots/cold-management/1.webp" alt="The Long Dark blizzard visibility" caption="Wind and blizzards drain warmth far faster than still cold." >}}
+
+
 1. **Check the weather and wind before moving.** A clear, calm window is your travel time.
 2. **Move with a destination.** Every trip should end at a known shelter or a fire spot.
 3. **Warm up before you are cold.** Restoring warmth early costs less than recovering from a freeze.
@@ -26,6 +29,9 @@ Cold in The Long Dark is a resource you spend, not a meter you wait to turn red.
 5. **Layer intelligently.** A good coat beats four socks; weight slows you down and drains condition faster.
 
 ## Clothing priorities
+
+{{< figure src="/images/screenshots/cold-management/2.webp" alt="The Long Dark freezing forest" caption="Watch the warmth meter — the freezing spiral starts quietly." >}}
+
 
 | Slot | Priority | Why |
 |---|---|---|

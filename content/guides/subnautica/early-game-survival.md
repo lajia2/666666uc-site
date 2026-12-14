@@ -7,9 +7,9 @@ games: ["Subnautica"]
 categories: ["Guides"]
 tags: ["Survival", "Beginners", "Early Game"]
 author: "666666UC"
-cover: /images/covers/early-game-survival.png
-coverAlt: "Subnautica early game survival guide cover"
-imageCredit: "Original 666666UC graphic"
+cover: /images/covers/early-game-survival.webp
+coverAlt: "Subnautica official screenshot"
+imageCredit: "Screenshot via Steam storefront (Subnautica)"
 lastVerified: 2026-12-14
 platform: "PC / Console"
 version: "current build"
@@ -21,6 +21,9 @@ The first hour of Subnautica is won in shallow water. **Stay in the Safe Shallow
 
 ## The first-hour loop
 
+{{< figure src="/images/screenshots/early-game-survival/1.webp" alt="Subnautica shallow water start" caption="Your first hour is about basics: air, food, water and a Scanner." >}}
+
+
 1. **Scan everything.** Fragments and lifeforms unlock blueprints. Scan every new thing you pass.
 2. **Gather titanium and quartz.** These gate the Scanner, knife, tanks and base pieces.
 3. **Get food and water.** Cooked fish and purified water beat raw ingredients.
@@ -29,6 +32,9 @@ The first hour of Subnautica is won in shallow water. **Stay in the Safe Shallow
 6. **Build a small base near the Lifepod.** A charger and storage make the loop shorter.
 
 ## Starter resources
+
+{{< figure src="/images/screenshots/early-game-survival/2.webp" alt="Subnautica exploring reef with fragments" caption="Push into fragments only after you have the Seaglide or Seamoth." >}}
+
 
 | Resource | Where | Used for |
 |---|---|---|

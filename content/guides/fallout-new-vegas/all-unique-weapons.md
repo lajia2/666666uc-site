@@ -7,9 +7,9 @@ games: ["Fallout: New Vegas"]
 categories: ["Guides"]
 tags: ["Weapons", "Collectibles", "DLC"]
 author: "666666UC"
-cover: /images/covers/all-unique-weapons.png
-coverAlt: "Fallout New Vegas all unique weapons checklist cover"
-imageCredit: "Original 666666UC graphic"
+cover: /images/covers/all-unique-weapons.webp
+coverAlt: "Fallout: New Vegas official screenshot"
+imageCredit: "Screenshot via Steam storefront (Fallout: New Vegas)"
 lastVerified: 2026-12-14
 platform: "PC / Console"
 version: "current patched build"
@@ -21,6 +21,9 @@ Fallout: New Vegas has dozens of unique weapons spread across the base game and 
 
 ## Base game: early and mid-game uniques
 
+{{< figure src="/images/screenshots/all-unique-weapons/1.webp" alt="Fallout New Vegas Pip-Boy interface" caption="The Pip-Boy lists every weapon with its stats and DLC origin." >}}
+
+
 | Weapon | Type | Source | Note |
 |---|---|---|---|
 | Lucky | .357 Magnum | Bison Motel, Primm | 75 Lockpick for the room |
@@ -31,6 +34,9 @@ Fallout: New Vegas has dozens of unique weapons spread across the base game and 
 | That Gun | Pistol | Novac | Keeper during the first visit |
 
 ## Base game: late and faction-locked uniques
+
+{{< figure src="/images/screenshots/all-unique-weapons/2.webp" alt="Fallout New Vegas wasteland at sunset" caption="Unique weapons are spread across the Mojave and every DLC add-on." >}}
+
 
 | Weapon | Type | Source | Note |
 |---|---|---|---|

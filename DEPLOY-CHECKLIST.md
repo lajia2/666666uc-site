@@ -19,6 +19,10 @@
 | `scripts/bing_webmaster.py` 的 `SITES` | 已改为 `https://666666uc.com/` |
 | `scripts/indexnow_push.py` 的 `HOST` | 已改为 `666666uc.com` |
 | `.gitignore` | 已建（排除 `public/`、`.scratch/`、lock 文件） |
+| 首页游戏卡 | 已显示 genre 标签 + 动态篇数 + Verified 日期 |
+| GitHub 推送 | 已完成：`666666uc-site`，commit `4c07460`，68 files，无密钥/构建产物 |
+| Cloudflare Pages | 已部署：项目 `666666uc-site`，Hugo preset + HUGO_VERSION=0.171.1 + `hugo --gc --minify` + output `public`；线上 https://666666uc-site.pages.dev 返回 200，title/CSS/卡片篇数均正确 |
+| 域名 + SSL | 已接入：NS 改到 Cloudflare（andronicus/novalee），`666666uc.com` 与 `www.666666uc.com` 均已在 Pages 添加，`666666uc.com` 状态「活动 + SSL 已启用」，正式域名首页抓取正常 |
 | 构建验证 | 通过：79 pages / 27 static files / 272 ms |
 | 品牌残留扫描 | 无 `a23z` / `PQHB` / `pqhb` / `gamege` 残留 |
 

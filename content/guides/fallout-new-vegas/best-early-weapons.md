@@ -7,9 +7,9 @@ games: ["Fallout: New Vegas"]
 categories: ["Guides"]
 tags: ["Weapons", "Early Game", "Beginners"]
 author: "666666UC"
-cover: /images/covers/best-early-weapons.png
-coverAlt: "Fallout New Vegas early weapons guide cover"
-imageCredit: "Original 666666UC graphic"
+cover: /images/covers/best-early-weapons.webp
+coverAlt: "Fallout: New Vegas official screenshot"
+imageCredit: "Screenshot via Steam storefront (Fallout: New Vegas)"
 lastVerified: 2026-12-14
 platform: "PC / Console"
 version: "current patched build"
@@ -18,6 +18,9 @@ version: "current patched build"
 The best early weapon in Fallout: New Vegas is **Lucky**, a unique .357 Magnum in Primm, if you have 75 Lockpick. If you do not, take **Ratslayer** from Broc Flower Cave — it is the strongest easy-to-reach rifle in the opening area. Both are available within the first hour and both stay useful far longer than their location suggests.
 
 ## The short list
+
+{{< figure src="/images/screenshots/best-early-weapons/1.webp" alt="Fallout New Vegas wasteland combat with a rifle" caption="Early combat in the Mojave — Lucky and Ratslayer carry you through the opening hours." >}}
+
 
 | Weapon | Type | Where to get it | Requirement | Why it matters |
 |---|---|---|---|---|
@@ -28,6 +31,9 @@ The best early weapon in Fallout: New Vegas is **Lucky**, a unique .357 Magnum i
 | Plasma Pistol | Energy weapon | Chet in Goodsprings (chance) | Caps | Strong energy option before mid-game |
 
 ## Lucky: the best all-round early unique
+
+{{< figure src="/images/screenshots/best-early-weapons/2.webp" alt="Fallout New Vegas Pip-Boy weapon inventory" caption="Compare weapon stats in the Pip-Boy before committing to a build." >}}
+
 
 Lucky sits in the Bison Motel in Primm, in a locked room. You need **75 Lockpick** to open the door, which is a real gate on a first character — a temporary Lockpick boost from a skill book or magazine can bridge the gap.
 
