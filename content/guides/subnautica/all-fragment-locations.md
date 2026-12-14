@@ -104,4 +104,4 @@ Biomes and depth bands cross-checked on 2026-12-14 against current community fra
 
 ## Image credits
 
-- Cover: Original 666666UC graphic.
+- Cover and in-article screenshots: Steam storefront (Subnautica). Official game screenshots; all rights to their respective owners.

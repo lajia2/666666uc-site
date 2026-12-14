@@ -88,4 +88,4 @@ Region trade-offs assessed on 2026-12-14 against current Survival Mode. Region l
 
 ## Image credits
 
-- Cover: Original 666666UC graphic.
+- Cover and in-article screenshots: Steam storefront (The Long Dark). Official game screenshots; all rights to their respective owners.

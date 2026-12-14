@@ -100,4 +100,4 @@ Conditions and cures summarised on 2026-12-14 for current Survival Mode. Item na
 
 ## Image credits
 
-- Cover: Original 666666UC graphic.
+- Cover and in-article screenshots: Steam storefront (The Long Dark). Official game screenshots; all rights to their respective owners.

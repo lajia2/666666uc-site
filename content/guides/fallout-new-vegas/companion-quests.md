@@ -98,4 +98,4 @@ Trigger conditions and consequences summarised on 2026-12-14 for the current pat
 
 ## Image credits
 
-- Cover: Original 666666UC graphic.
+- Cover and in-article screenshots: Steam storefront (Fallout: New Vegas). Official game screenshots; all rights to their respective owners.

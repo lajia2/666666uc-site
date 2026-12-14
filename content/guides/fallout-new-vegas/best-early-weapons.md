@@ -97,4 +97,4 @@ Locations cross-checked against community guides and player reports on 2026-12-1
 
 ## Image credits
 
-- Cover: Original 666666UC graphic.
+- Cover and in-article screenshots: Steam storefront (Fallout: New Vegas). Official game screenshots; all rights to their respective owners.

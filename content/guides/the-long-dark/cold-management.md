@@ -94,4 +94,4 @@ Mechanics summarised on 2026-12-14 for current Survival Mode. Exact warmth value
 
 ## Image credits
 
-- Cover: Original 666666UC graphic.
+- Cover and in-article screenshots: Steam storefront (The Long Dark). Official game screenshots; all rights to their respective owners.

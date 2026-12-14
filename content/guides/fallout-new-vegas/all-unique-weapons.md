@@ -136,4 +136,4 @@ Grouped and checked on 2026-12-14 against community weapon lists for the current
 
 ## Image credits
 
-- Cover: Original 666666UC graphic.
+- Cover and in-article screenshots: Steam storefront (Fallout: New Vegas). Official game screenshots; all rights to their respective owners.
