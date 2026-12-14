@@ -23,6 +23,8 @@
 | GitHub 推送 | 已完成：`666666uc-site`，commit `4c07460`，68 files，无密钥/构建产物 |
 | Cloudflare Pages | 已部署：项目 `666666uc-site`，Hugo preset + HUGO_VERSION=0.171.1 + `hugo --gc --minify` + output `public`；线上 https://666666uc-site.pages.dev 返回 200，title/CSS/卡片篇数均正确 |
 | 域名 + SSL | 已接入：NS 改到 Cloudflare（andronicus/novalee），`666666uc.com` 与 `www.666666uc.com` 均已在 Pages 添加，`666666uc.com` 状态「活动 + SSL 已启用」，正式域名首页抓取正常 |
+| 真实截图升级 | 已完成：9 封面 + 3 hub + 18 正文截图（Steam 官方截图，WebP），署名 Steam storefront；Git 断连已修（GitHub App 仓库权限加 666666uc-site），自动部署恢复 |
+| 待办 | GSC/Bing 验证、GA4 Measurement ID、IndexNow 首次推送、www 状态确认 |
 | 构建验证 | 通过：79 pages / 27 static files / 272 ms |
 | 品牌残留扫描 | 无 `a23z` / `PQHB` / `pqhb` / `gamege` 残留 |
 

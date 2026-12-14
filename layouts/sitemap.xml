@@ -1,7 +1,9 @@
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{{- $seen := slice -}}
 {{- range .Data.Pages -}}
-  {{- if not .Params.noindex -}}
+  {{- if and (not .Params.noindex) (not (in $seen .Permalink)) -}}
+  {{- $seen = $seen | append .Permalink -}}
   {{- $prio := 0.5 -}}
   {{- $freq := "monthly" -}}
   {{- if .IsHome -}}{{- $prio = 1.0 -}}{{- $freq = "daily" -}}
