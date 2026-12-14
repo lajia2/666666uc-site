@@ -1,0 +1,35 @@
+baseURL = "https://666666uc.com/"
+title = "666666UC"
+enableRobotsTXT = true
+enableGitInfo = false
+summaryLength = 30
+disableHugoGeneratorInject = true
+
+[pagination]
+  pagerSize = 12
+
+[params]
+  description = "Practical guides, checklists and tools for classic games that deserve better documentation. Find completion checklists, all locations, builds, quest choices and fixes."
+  author = "666666UC"
+  locale = "en_US"
+  themeColor = "#12304f"
+  ogImage = "/images/og-default.png"
+  gaTrackingID = ""
+  googleSiteVerification = ""
+
+[taxonomies]
+  game = "games"
+  category = "categories"
+  tag = "tags"
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML", "RSS"]
+
+[sitemap]
+  changefreq = "weekly"
+  priority = 0.5
+
+[markup.goldmark.renderer]
+  unsafe = true

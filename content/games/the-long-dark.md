@@ -1,0 +1,48 @@
+---
+title: "The Long Dark Guides & Checklists"
+description: "The Long Dark guides: best starting regions, cold management, condition cures, base locations and beginner survival."
+date: 2026-12-14
+draft: false
+games: ["The Long Dark"]
+game: "The Long Dark"
+genre: "Survival"
+categories: ["Games"]
+layout: single
+lastVerified: 2026-12-14
+platform: "PC / Console"
+---
+
+# The Long Dark Guides & Checklists
+
+Start here: **pick Mystery Lake for your first survival run, treat warmth as a resource you spend, and secure a bed and a fire source before you try to loot a whole region.** The guides below turn that into repeatable steps.
+
+## Game facts
+
+| Field | Detail |
+|---|---|
+| Release | 2014, full release 2017 |
+| Best version for new players | Current Survival Mode build |
+| Setting | Northern Canadian wilderness |
+| Documented here | Starting regions, cold management, conditions, base sites, feats |
+
+## Start here
+
+- [The Long Dark Best Starting Regions for Beginners](/guides/the-long-dark/best-starting-regions/)
+- [The Long Dark Cold Management Guide](/guides/the-long-dark/cold-management/)
+- [The Long Dark How to Cure Every Condition](/guides/the-long-dark/cure-conditions/)
+
+## Content matrix
+
+| Category | What you will find |
+|---|---|
+| Walkthrough | First-night plan, region selection |
+| Survival | Warmth, rest, condition cures |
+| Best-of | Base locations, starting regions |
+| Mechanics | Feats, crafting, wildlife |
+| Troubleshooting | Residual cold, condition stacking |
+
+## Why this game gets documented here
+
+The Long Dark's systems are stable, but its practical knowledge — where to warm up, which region forgives mistakes, how conditions stack — is scattered across short forum posts and outdated videos. A maintained checklist and decision table is more useful than another encyclopedic wiki page.
+
+Last verified: 2026-12-14. Region names and condition mechanics are checked against the current Survival Mode; difficulty-specific differences are called out in each guide.
