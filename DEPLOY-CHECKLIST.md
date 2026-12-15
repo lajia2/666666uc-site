@@ -24,7 +24,12 @@
 | Cloudflare Pages | 已部署：项目 `666666uc-site`，Hugo preset + HUGO_VERSION=0.171.1 + `hugo --gc --minify` + output `public`；线上 https://666666uc-site.pages.dev 返回 200，title/CSS/卡片篇数均正确 |
 | 域名 + SSL | 已接入：NS 改到 Cloudflare（andronicus/novalee），`666666uc.com` 与 `www.666666uc.com` 均已在 Pages 添加，`666666uc.com` 状态「活动 + SSL 已启用」，正式域名首页抓取正常 |
 | 真实截图升级 | 已完成：9 封面 + 3 hub + 18 正文截图（Steam 官方截图，WebP），署名 Steam storefront；Git 断连已修（GitHub App 仓库权限加 666666uc-site），自动部署恢复 |
-| 待办 | GSC/Bing 验证、GA4 Measurement ID、IndexNow 首次推送、www 状态确认 |
+| GSC/Bing 验证 | 已完成：HTML 文件验证文件已部署，GSC 通过；Bing XML 文件已部署 |
+| GA4 | 已配置 `G-351LQPY5GW`，线上验证通过 |
+| IndexNow | 首次全量推送成功：44 URL，HTTP 200 |
+| Bing 数据 | API 正常，sitemap 已被抓取（44 URL，Status=Success），流量数据待积累 |
+| www→主域 301 | 已完成：Cloudflare Redirect Rule「从 WWW 重定向到根」(301，保留路径) 已部署；www DNS 记录已切为橙云 Proxied；远端验证 www 内链全部解析为主域，301 生效 |
+| 待办 | 两站 About 互推、a23z 页脚 PQ→A23 |
 | 构建验证 | 通过：79 pages / 27 static files / 272 ms |
 | 品牌残留扫描 | 无 `a23z` / `PQHB` / `pqhb` / `gamege` 残留 |
 
@@ -201,7 +206,7 @@ python scripts/indexnow_push.py
 | Cloudflare 账号 | 现有 | 复用 |
 | Cloudflare Pages | 现有项目 | 新建项目 |
 | GSC property | `a23z.com` | `666666uc.com`（新建） |
-| GA4 property | `G-37CSNW3FPB` | 新建，待填 |
+| GA4 property | `G-37CSNW3FPB` | `G-351LQPY5GW`（已配置上线） |
 | Bing 站点 | `https://a23z.com/` | `https://666666uc.com/`（新建） |
 | IndexNow key | `4a76f2bfd571b99de674d612172f9280` | `ba39d480232a4a2f9d4eeb930eceba84` |
 | 内容方向 | GTA6 / POE2 / 原神，新游日更 | 老游戏工具攻略，Checklist / 决策表 / 排错 |
@@ -218,3 +223,60 @@ python scripts/indexnow_push.py
 6. 把 GA4 Measurement ID 发我，我完成配置并重建
 7. 告诉我可以推送了，我跑 IndexNow 全量提交
 8. 观察 3–7 天 GSC / Bing / GA4 数据，再决定是否开自动化日更
+
+---
+
+## 11. www → 主域 301 重定向方案（✅ 已完成 2026-12-14）
+
+**问题**：`https://www.666666uc.com/` 当前直接返回完整内容（HTTP 200），与主域内容完全相同，构成重复内容。Google 会分散权重，可能出现"重复网页"提示。
+
+**目标**：让 `www.666666uc.com` 永久重定向（301）到 `https://666666uc.com/`，只保留主域一个规范地址。
+
+**实际完成配置（2026-12-14）**：
+- Cloudflare → 规则 → 重定向规则，用模板"从 WWW 重定向到根"建立规则并启用：`https://www.*` → `https://$1`，状态 301，保留路径。
+- 关键点：www 的 DNS 记录必须从灰云（仅 DNS）切成**橙云（已代理 Proxied）**，否则请求绕开 Cloudflare 边缘，规则不生效。用户把 www 的 CNAME 记录代理状态改为"已代理"后规则生效。
+- 验证：远端抓取 `https://www.666666uc.com/` 及文章页，页面内链由 `https://www.666666uc.com/...` 全部变为 `https://666666uc.com/...`，说明请求已 301 落到主域渲染。www 的 A/AAAA 解析到 Cloudflare 边缘 IP（104.21.8.166 / 172.67.139.201），确认走代理。
+- 注：Pages 站点的 `_redirects` 不支持域名级（www→apex）重定向，必须用 Cloudflare 边缘的 Redirect Rule。
+
+### 方案 A：重定向规则（推荐，保留路径）
+
+1. 打开 https://dash.cloudflare.com/ → 进入 `666666uc.com` 站点
+2. 左侧菜单 **规则 / Rules** → **重定向规则 / Redirect Rules**
+3. **创建规则 / Create rule**
+4. 填写：
+   - 规则名称：`www to apex 301`
+   - 表达式编辑器（Expression）填：
+     ```
+     (http.host eq "www.666666uc.com")
+     ```
+   - 操作选 **重定向 / Redirect**
+   - 类型选 **Permanent (301)**（有的版本叫"永久重定向"）
+   - 目标 URL 填：
+     ```
+     https://666666uc.com/:path
+     ```
+     **`:path` 必须带上**——保留原路径，保证 `www.666666uc.com/guides/xxx` 跳到 `666666uc.com/guides/xxx`，权重完整传递。不带会让所有页面跳首页，文章链接失效。
+5. **部署 / Deploy**
+
+### 方案 B：批量重定向（备选）
+
+若找不到"重定向规则"，用 **管理 → 批量重定向 / Bulk Redirects**：
+- 源 URL：`https://www.666666uc.com/`
+- 目标 URL：`https://666666uc.com/`
+- 勾选 **Include subdomains** 和 **Preserve query string**
+
+路径保留不如方案 A 灵活，优先用 A。
+
+### 验证（部署后）
+
+```bash
+curl -sI https://www.666666uc.com/                      # 应返回 301，Location: https://666666uc.com/
+curl -sI https://www.666666uc.com/guides/               # 应返回 301，Location: https://666666uc.com/guides/
+curl -sI https://666666uc.com/                          # 应返回 200（主域不受影响）
+```
+
+GSC 里如果同时存在 www property，301 后会自动合并到主域，不用手动删。
+
+### a23z.com 同样要做
+
+用相同方法给 `a23z.com` 加一条：表达式 `(http.host eq "www.a23z.com")`，目标 `https://a23z.com/:path`。两站保持一致。
