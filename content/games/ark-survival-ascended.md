@@ -1,0 +1,28 @@
+---
+title: "ARK: Survival Ascended Guides"
+description: "Practical ARK: Survival Ascended guides for Dragontopia creatures, taming and crafting, with official-source verification and no invented stats."
+date: 2026-12-17
+draft: false
+games: ["ARK: Survival Ascended"]
+categories: ["Games"]
+author: "666666UC"
+cover: /images/covers/dragontopia-creatures.webp
+coverAlt: "ARK Dragontopia official screenshot of dragons flying between floating islands"
+imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
+---
+
+# ARK: Survival Ascended
+
+Guides for **ARK: Survival Ascended (ASA)**, the Unreal Engine 5 remake of ARK: Survival Evolved. Our ASA coverage focuses on the **Dragontopia** DLC (released 11 December 2026 with ASA v101.8): creature lists, taming methods and resource-gear changes, verified against Studio Wildcard's release notes rather than community guesswork.
+
+## Latest guides
+
+- [All 12 Dragontopia Dragons and How to Tame Each One](/guides/ark-survival-ascended/dragontopia-creatures/) — the nine new creatures plus Umbra, Lumina and Gargantar, with official roles and unlock conditions.
+- [How to Tame the Qilin in ARK Dragontopia](/guides/ark-survival-ascended/qilin-taming/) — the riding tame, step by step, with community-measured numbers clearly labelled.
+- [Dragontopia Materials: Dragon Saddles and the Drake Claw](/guides/ark-survival-ascended/dragontopia-materials/) — what v101.8 changed about existing dragon gear, and the map's new resource-linked systems.
+
+## How we cover ASA
+
+ARK's developer has not published spawn coordinates or creature stats for Dragontopia. Our guides state the officially documented mechanics and mark any player-measured figures as such. If a number is not confirmed by Studio Wildcard, we label it rather than presenting it as fact.
+
+For the original 2017 game, see ARK: Survival Evolved coverage elsewhere; these guides target the Ascended build specifically.
