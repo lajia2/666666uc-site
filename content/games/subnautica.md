@@ -28,6 +28,7 @@ Start here: **stay in the Safe Shallows, scan every fragment you see, build a Sc
 ## Start here
 
 - [Subnautica All Fragment Locations Guide](/guides/subnautica/all-fragment-locations/)
+- [Subnautica All Wreck Locations by Biome](/guides/subnautica/wreck-locations/)
 - [Subnautica Best Base Locations](/guides/subnautica/best-base-locations/)
 - [Subnautica Early Game Survival Guide](/guides/subnautica/early-game-survival/)
 

@@ -30,6 +30,7 @@ Start here: **pick Mystery Lake for your first survival run, treat warmth as a r
 - [The Long Dark Best Starting Regions for Beginners](/guides/the-long-dark/best-starting-regions/)
 - [The Long Dark Cold Management Guide](/guides/the-long-dark/cold-management/)
 - [The Long Dark How to Cure Every Condition](/guides/the-long-dark/cure-conditions/)
+- [How to Handle Hostile Wildlife](/guides/the-long-dark/hostile-wildlife/)
 
 ## Content matrix
 
