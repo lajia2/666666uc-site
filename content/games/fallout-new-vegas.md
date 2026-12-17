@@ -27,6 +27,8 @@ Start here if you want the short version: **grab Lucky or Ratslayer early, keep 
 
 ## Start here
 
+- [Fallout New Vegas All Endings and How to Unlock Them](/guides/fallout-new-vegas/all-endings/)
+- [Fallout New Vegas DLC Order and Where to Start](/guides/fallout-new-vegas/dlc-order/)
 - [Fallout New Vegas Best Early Weapons and Where to Get Them](/guides/fallout-new-vegas/best-early-weapons/)
 - [Fallout New Vegas All Unique Weapons by DLC](/guides/fallout-new-vegas/all-unique-weapons/)
 - [Fallout New Vegas Companion Quests and Consequences](/guides/fallout-new-vegas/companion-quests/)
@@ -38,7 +40,9 @@ Start here if you want the short version: **grab Lucky or Ratslayer early, keep 
 | Walkthrough | Early-game route, weapon pickups |
 | Collectibles | Unique weapons by base game and DLC |
 | Quests | Companion quests and their consequences |
-| Mechanics | Skill checks, faction choice outcomes |
+| Mechanics | Skill checks, faction choice outcomes, character traits |
+| Endings | All four main endings and their trigger quests |
+| DLC | Recommended play order and level ranges |
 | Troubleshooting | Missed items, quest triggers |
 
 ## Why this game gets documented here
