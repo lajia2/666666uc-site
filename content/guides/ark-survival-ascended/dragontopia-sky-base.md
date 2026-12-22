@@ -10,9 +10,9 @@ author: "666666UC"
 cover: /images/covers/dragontopia-sky-base.webp
 coverAlt: "ARK Dragontopia structures built on a floating island above the clouds"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-22
 platform: "PC"
-version: "ASA v101.8 (Dragontopia)"
+version: "ASA v103.5 (Dragontopia)"
 ---
 
 **An ARK Dragontopia sky base is built from tileable Sky Platforms anchored around a powered Generator.** Studio Wildcard's official details are clear on how the platform system is powered and what you can put on it — but give no build costs, weights or platform limits. This guide keeps to what the developer actually stated.

@@ -10,9 +10,9 @@ author: "666666UC"
 cover: /images/covers/dragontopia-dragon-horn.webp
 coverAlt: "ARK Dragontopia official screenshot of dragons flying across floating islands"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 platform: "PC"
-version: "ASA v101.8 (Dragontopia)"
+version: "ASA v103.5 (Dragontopia)"
 ---
 
 **The ARK Dragontopia Dragon Horn is the tool of the dragonrider's bond: Studio Wildcard says forging a bond with your chosen dragon lets you call it for a midair rescue, send it safely into the clouds, and revive it at an activated Watchtower.** It is not a weapon — it is the recovery and recall half of the bond system. This page collects everything the official release materials actually say about it, and flags what Wildcard has not published.

@@ -10,9 +10,9 @@ author: "666666UC"
 cover: /images/covers/dragontopia-airships.webp
 coverAlt: "ARK Dragontopia airships with orange sails flying between floating islands"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-22
 platform: "PC"
-version: "ASA v101.8 (Dragontopia)"
+version: "ASA v103.5 (Dragontopia)"
 ---
 
 **ARK Dragontopia airships are the rune-lifted Sloop and Brigantine warships at the centre of the map's sky combat.** Studio Wildcard's official DLC notes describe two pilotable ships, a crew-served cannon system and the shipyard that builds them — but publish no speed, handling or stat comparison. This page collects what is officially stated and marks the rest as unconfirmed.
@@ -63,6 +63,20 @@ That second placement option is the reason a sky base and an airship fleet are n
 - **Combat targets:** the [three sky outposts](/guides/ark-survival-ascended/dragontopia-outposts/) and Stone Army armadas are the stated reasons to take a ship into the air.
 - **Not a separate purchase:** these ships are part of the Dragontopia DLC, not the separate Galaxy Wars DLC — see the [DLC comparison](/guides/ark-survival-ascended/galaxy-wars-vs-dragontopia/) before buying.
 
+## Confirmed airship fixes in v103.5
+
+Studio Wildcard's **v103.5** patch notes (18 December 2026) list several airship and shipyard changes. These are quoted from the official notes and were not in the launch build:
+
+- "Extended the pickup timer for Shipyards and Air Shipyards to match Large Platforms."
+- "Reduced Alchemy Cannon crafting costs."
+- "Fixed an issue that caused players to rubber-band back to the airship steering wheel after dismounting."
+- "Fixed some airship cannons becoming unusable near enemy airships."
+- "Fixed airship anchoring with a gamepad."
+- "Fixed the airship maiden voyage music cutting out when the ship stopped."
+- "Fixed creatures turning in place unexpectedly while on a rotating ship or airship." (v102.1, 15 December 2026)
+
+Wildcard reduced the Alchemy Cannon crafting cost in v103.5 but did **not** publish the new value, so no cost figure is given here. The same applies to the pickup timer — the longer duration is confirmed, the exact seconds are not.
+
 ## What is not published
 
 Wildcard has **not** released ship speed, armour values, cannon damage numbers, build costs, crew-slot counts or a Sloop/Brigantine stat comparison. This guide deliberately omits them rather than passing off community figures as official ones. Airship behaviour can change with hotfixes — verify against the current build before committing to a long flight.
@@ -94,7 +108,7 @@ No. The Stone Army description lists "patrolling enemy Brigantines", so the same
 
 ## Sources and verification note
 
-Checked 2026-12-18 against Studio Wildcard's official ARK: Dragontopia Steam store listing (app 4558490) and the ASA v101.8 release notes dated 10 December 2026. Ship names, deck description, cannon modes, shipyard placement and the enemy Brigantine line are quoted or closely paraphrased from that source. No ship stats or damage figures are stated because the developer has not published them.
+Checked 2026-12-22 (version corrected to ASA v103.5) against Studio Wildcard's official ARK: Dragontopia Steam store listing (app 4558490), the ASA v101.8 launch notes (10 December 2026) and the official v102.1/v103.5 patch notes. Ship names, deck description, cannon modes, shipyard placement and the enemy Brigantine line are quoted or closely paraphrased from the developer's text; the airship fixes section quotes the v102.1/v103.5 notes verbatim. No ship stats or damage figures are stated because the developer has not published them.
 
 ## Image credits
 

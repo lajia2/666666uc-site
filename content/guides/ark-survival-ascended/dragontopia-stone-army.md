@@ -10,9 +10,9 @@ author: "666666UC"
 cover: /images/covers/dragontopia-stone-army.webp
 coverAlt: "ARK Dragontopia official screenshot of an airship flying past floating islands and creatures"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 platform: "PC"
-version: "ASA v101.8 (Dragontopia)"
+version: "ASA v103.5 (Dragontopia)"
 ---
 
 **The Stone Army is ARK Dragontopia's hostile faction, and Studio Wildcard names three enemy categories: corrupted rock-and-clay warriors, patrolling enemy Brigantines, and armored Dominated Dragons.** This guide lists those enemies using only the developer's wording and connects them to the outpost encounters where you meet them. No spawn rates, health values or loot numbers are presented — Wildcard has not published them.

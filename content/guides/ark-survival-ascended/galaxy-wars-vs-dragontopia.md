@@ -10,9 +10,9 @@ author: "666666UC"
 cover: /images/covers/galaxy-wars-vs-dragontopia.webp
 coverAlt: "ARK Galaxy Wars official screenshot of a sci-fi VTOL dropship in flight"
 imageCredit: "Screenshot via Steam storefront (ARK: Galaxy Wars, Studio Wildcard)"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-22
 platform: "PC"
-version: "ASA v101.8"
+version: "ASA v103.5"
 ---
 
 **ARK Galaxy Wars and ARK Dragontopia are two separate paid DLCs for ARK: Survival Ascended that launched around the same time.** Both are $19.99 on Steam and both released in December 2026, but they add completely different content. This comparison uses only Studio Wildcard's official store descriptions so you can tell which one you are actually buying.

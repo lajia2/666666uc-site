@@ -10,9 +10,9 @@ author: "666666UC"
 cover: /images/covers/dragontopia-best-dragon.webp
 coverAlt: "ARK Dragontopia official screenshot of a dragon in a forested floating region"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 platform: "PC"
-version: "ASA v101.8 (Dragontopia)"
+version: "ASA v103.5 (Dragontopia)"
 ---
 
 **Which ARK Dragontopia dragon you should tame first is a question of role, not raw numbers: Wildcard publishes 12 dragons with clearly different jobs, but no damage or stat table.** So the honest answer is to pick by the role you want for your first run — a travel mount, a support dragon, or an elemental attacker. This guide groups the official roster by job and gives a recommendation for each playstyle. It deliberately does not invent a "top tier" ranking the developer never published.

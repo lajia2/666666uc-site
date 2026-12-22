@@ -10,9 +10,9 @@ author: "666666UC"
 cover: /images/covers/dragontopia-regions.webp
 coverAlt: "ARK Dragontopia official screenshot of castles on floating islands"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 platform: "PC"
-version: "ASA v101.8 (Dragontopia)"
+version: "ASA v103.5 (Dragontopia)"
 ---
 
 **ARK Dragontopia is split into five named regions, each with its own terrain and hazards: Studio Wildcard lists Elder Tree Wilds, Stormspire Crags, Scarlet Frostlands, Ashbloom Peaks and the Elemental Sanctum at the apex.** This page gives the full official description of each region, in order, plus how the traversal and progression systems tie them together. Details the developer has not published — coordinates, exact sizes, spawn tables — are left out.

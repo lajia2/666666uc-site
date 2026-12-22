@@ -10,9 +10,9 @@ author: "666666UC"
 cover: /images/covers/dragontopia-materials.webp
 coverAlt: "ARK Dragontopia official screenshot of an airship flying over floating islands"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-17
+lastVerified: 2026-12-22
 platform: "PC"
-version: "ASA v101.8 (Dragontopia)"
+version: "ASA v103.5 (Dragontopia)"
 ---
 
 **ASA v101.8 changed the recipe rules for existing dragon gear: the "early-access" saddles for Umbra, Lumina and Gargantar, and the Drake Claw grappler, now require Dragontopia resources to craft.** If you tamed one of those dragons before the map arrived, the animal carried over but the gear recipe did not — you will need to gather on the new map before you can re-craft a saddle or grappler. This page covers that change and the resource-linked gear Dragontopia adds.

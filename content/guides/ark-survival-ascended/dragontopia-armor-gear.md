@@ -10,9 +10,9 @@ author: "666666UC"
 cover: /images/covers/dragontopia-armor-gear.webp
 coverAlt: "ARK Dragontopia official screenshot of a survivor using alchemical gear in combat"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 platform: "PC"
-version: "ASA v101.8 (Dragontopia)"
+version: "ASA v103.5 (Dragontopia)"
 ---
 
 **Draconic Armor, the Alchemy Shield and the Dragonfire Launcher are three pieces of ARK Dragontopia's "Alchemical Engineering" gear line, and Studio Wildcard describes a distinct job for each one.** This guide rounds up those three items using only the developer's own words, shows how they sit alongside the other gear in that same list, and flags every stat the developer has not published. This is a gear inventory, not a crafting-cost table — no recipe or damage number below is presented as fact.

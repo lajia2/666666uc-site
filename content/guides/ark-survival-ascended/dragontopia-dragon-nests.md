@@ -10,9 +10,9 @@ author: "666666UC"
 cover: /images/covers/dragontopia-dragon-nests.webp
 coverAlt: "ARK Dragontopia official screenshot of a dragon beside a golden structure"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-22
 platform: "PC"
-version: "ASA v101.8 (Dragontopia)"
+version: "ASA v103.5 (Dragontopia)"
 ---
 
 **Dragon Nests and Golden Isles are ARK Dragontopia's open-sky resource gamble: Studio Wildcard says the fleeting isles are brimming with Gold and perilous Dragon Nests, where stealing a prized egg "brings the sky's wrath down on your heels".** The reward is real and the risk is explicit in the developer's own wording. This page covers the nests, the isles, and the Backpack Incubator that turns a stolen egg into a hatchling — plus everything Wildcard has not pinned down.

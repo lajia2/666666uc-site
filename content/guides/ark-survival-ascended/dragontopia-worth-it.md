@@ -10,9 +10,9 @@ author: "666666UC"
 cover: /images/covers/dragontopia-worth-it.webp
 coverAlt: "ARK Dragontopia official screenshot of a glowing crystalline sanctuary with dragons flying"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 platform: "PC"
-version: "ASA v101.8 (Dragontopia)"
+version: "ASA v103.5 (Dragontopia)"
 ---
 
 **Is ARK Dragontopia worth it for you? The honest answer starts with what the DLC actually contains — Studio Wildcard lists a full aerial world, 12 dragons, airships, a gear line, repeatable outposts and an endboss — and then weighs that against how much time you want to spend in ARK: Survival Ascended.** This page assesses the official content list only. It does not quote a price, because Wildcard's listing varies by region and sale, and it does not invent stats the developer has not published.

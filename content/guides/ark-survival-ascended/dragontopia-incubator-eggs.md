@@ -10,9 +10,9 @@ author: "666666UC"
 cover: /images/covers/dragontopia-incubator-eggs.webp
 coverAlt: "ARK Dragontopia official screenshot of a large dragon beside a survivor in a green wild area"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 platform: "PC"
-version: "ASA v101.8 (Dragontopia)"
+version: "ASA v103.5 (Dragontopia)"
 ---
 
 **The Backpack Incubator is ARK Dragontopia's mobile hatching tool: Studio Wildcard says you strap fertilized eggs to your back and complete field quests on the move to bond with hatchlings and speed up incubation.** This guide focuses on that incubation loop — how the developer describes it, where eggs come from, and how it differs from simply finding a nest. It is an operation guide, not the nest-and-Gold overview covered in the [dragon nests guide](/guides/ark-survival-ascended/dragontopia-dragon-nests/).

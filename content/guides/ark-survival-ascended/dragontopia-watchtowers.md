@@ -10,9 +10,9 @@ author: "666666UC"
 cover: /images/covers/dragontopia-watchtowers.webp
 coverAlt: "ARK Dragontopia official screenshot of floating islands connected across the sky"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-22
 platform: "PC"
-version: "ASA v101.8 (Dragontopia)"
+version: "ASA v103.5 (Dragontopia)"
 ---
 
 **ARK Dragontopia's Ancient Watchtowers are the map's progression spine: Studio Wildcard says rekindling their runes links the islands across the sky and awakens rushing wind currents and updrafts.** They are also the recovery point for the Dragon Horn and one of the stated requirements for the final boss. This page collects everything the official release notes actually say about them — and flags the details Wildcard has not published.

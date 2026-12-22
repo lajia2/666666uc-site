@@ -10,9 +10,9 @@ author: "666666UC"
 cover: /images/covers/dragontopia-creatures.webp
 coverAlt: "ARK Dragontopia official screenshot of dragons flying between floating islands"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-17
+lastVerified: 2026-12-22
 platform: "PC"
-version: "ASA v101.8 (Dragontopia)"
+version: "ASA v103.5 (Dragontopia)"
 ---
 
 **ARK: Dragontopia lists 12 tameable creatures — nine added in ASA v101.8 on 11 December 2026, plus Umbra, Lumina and Gargantar, which already existed and now spawn only on this map.** Every dragon has its own taming trial, so there is no single universal method. This page collects all 12 with their official roles, how each one is unlocked, and where the systems around them fit.

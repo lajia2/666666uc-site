@@ -9,6 +9,8 @@ author: "666666UC"
 cover: /images/covers/dragontopia-creatures.webp
 coverAlt: "ARK Dragontopia official screenshot of dragons flying between floating islands"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
+version: "ASA v103.5 (Dragontopia)"
+lastVerified: 2026-12-22
 ---
 
 # ARK: Survival Ascended

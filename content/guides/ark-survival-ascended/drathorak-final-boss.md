@@ -10,9 +10,9 @@ author: "666666UC"
 cover: /images/covers/drathorak-final-boss.webp
 coverAlt: "ARK Dragontopia official screenshot of a large dragon beside a survivor"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-22
 platform: "PC"
-version: "ASA v101.8 (Dragontopia)"
+version: "ASA v103.5 (Dragontopia)"
 ---
 
 **Drathorak is the Titanic Dragon-God at the top of ARK: Dragontopia. Studio Wildcard's release notes list it among the new tameable creatures, but the boss description says it is "freed by those brave champions who conquer Dragontopia's ultimate endboss" — so the way to get it is to win the final encounter, not to knock out a wild one.** Here is that sequence exactly as the developer published it, with the unofficial details left out.
@@ -28,7 +28,7 @@ Wildcard's "Awaken the Titanic Dragon-God 'Drathorak'" section gives four steps 
 3. **Survive the shifting elemental cataclysms across a collapsing sky-arena.** The notes call the threat "an apex threat unlike anything ARK has seen before".
 4. **Shatter the Dragon-God's ancient armor** and bring the colossus down to reclaim the heavens.
 
-That is the whole official procedure. Wildcard has not published boss health, phase counts, damage numbers, required gear, tribute item names or a guaranteed drop table. Any specific figures are community measurements rather than stated values, so this guide does not present them as fact.
+That is the whole official procedure. Wildcard has not published boss health, phase counts, damage numbers, required gear or tribute item names. The one officially published reward figure is the Drathorak reward spawn chance in the **v101.19** patch notes (Gamma 25% / Beta 50% / Alpha 75% / Single Player 100%) — see the patch section below. Other specific figures are community measurements rather than stated values, so this guide does not present them as fact.
 
 ## What the Elemental Sanctum adds to the fight
 
@@ -48,6 +48,16 @@ The official material is genuinely mixed, and it is worth being precise about it
 - The **boss section** frames it as the Titanic Dragon-God you bring crashing down after breaking its armour.
 
 The consistent reading is that Drathorak is obtained through the endboss encounter rather than by taming it in the open like an ordinary wild creature. The [12-creature list](/guides/ark-survival-ascended/dragontopia-creatures/) keeps it in the tameable list because that is where Wildcard placed it, while noting the boss condition.
+
+## Confirmed patch changes (v101.19 and v103.5)
+
+These lines are quoted from Studio Wildcard's official ASA patch notes with their version and date, so you can tell what changed after launch:
+
+- **v101.19 (server minor patch)** — "Increased the chance of spawning Drathorak reward: Gamma: 25%, Beta: 50%, Alpha: 75%, Single Player: 100%." This is a reward *spawn chance*, not a guaranteed drop table, and it is the only officially published Drathorak drop figure.
+- **v102.1 (15 Dec 2026)** — "Reduced the teleport preparation time for the tamed Drathorak from 60 to 20 seconds." and "Improved weak point targeting for unridden dragons during the Drathorak fight."
+- **v103.5 (18 Dec 2026)** — "Added a health marker for Drathorak's Ice Ball weak point." and "Improved reward cache loot quality at every difficulty for Fortress Assault and Dragon Prison Outposts."
+
+No boss health, damage or phase numbers were published in any of these patches — the changes above are the complete official record for this encounter.
 
 ## Related progression
 
@@ -85,7 +95,7 @@ At the Elemental Sanctum, the apex island of the Dragontopia skyworld. The notes
 
 ## Sources and verification note
 
-Checked 2026-12-18 against Studio Wildcard's official "ARK: Dragontopia and ARK Galaxy Wars available now!" announcement and ASA v101.8 release notes dated 10 December 2026 on Steam. Boss steps, Sanctum mechanics and the tameable-creature wording are quoted from that source. No health, damage, tribute-item or drop-rate figure is stated because the developer has not published one.
+Checked 2026-12-22 (version corrected to ASA v103.5) against Studio Wildcard's official "ARK: Dragontopia and ARK Galaxy Wars available now!" announcement, the ASA v101.8 launch notes (10 December 2026) and the official v101.19 / v102.1 / v103.5 patch notes. Boss steps, Sanctum mechanics and the tameable-creature wording are quoted from that source; the patch section quotes the later notes verbatim. The only officially published drop figure is the v101.19 reward spawn chance — no health, damage or tribute-item figure is stated because the developer has not published one.
 
 ## Image credits
 

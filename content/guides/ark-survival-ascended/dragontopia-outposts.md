@@ -10,9 +10,9 @@ author: "666666UC"
 cover: /images/covers/dragontopia-outposts.webp
 coverAlt: "ARK Dragontopia survivor camp beside a large official creature on an island"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-22
 platform: "PC"
-version: "ASA v101.8 (Dragontopia)"
+version: "ASA v103.5 (Dragontopia)"
 ---
 
 **ARK Dragontopia has three repeatable sky outposts — Fortress Assault, Free the Dragons and Wounded Dragon Rescue — that pay out sky loot and Stone Alchemy Crystals.** Studio Wildcard lists the objective sequence for each in the official DLC notes. This page lays all three out side by side and flags the numbers the developer did not publish.

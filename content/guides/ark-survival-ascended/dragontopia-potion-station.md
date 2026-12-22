@@ -10,9 +10,9 @@ author: "666666UC"
 cover: /images/covers/dragontopia-potion-station.webp
 coverAlt: "ARK Dragontopia glowing forest canopy of the Elder Tree Wilds"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-18
+lastVerified: 2026-12-22
 platform: "PC"
-version: "ASA v101.8 (Dragontopia)"
+version: "ASA v103.5 (Dragontopia)"
 ---
 
 **The ARK Dragontopia Potion Station brews alchemical concoctions from Crystals, Dragon Scales, Gold and Catalysts.** Studio Wildcard names four ingredient families and six broad effect types, but publishes no recipe list or brew quantities. This guide sticks to the official description and marks the gaps.
