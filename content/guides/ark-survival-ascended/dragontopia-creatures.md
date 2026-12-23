@@ -10,7 +10,7 @@ author: "666666UC"
 cover: /images/covers/dragontopia-creatures.webp
 coverAlt: "ARK Dragontopia official screenshot of dragons flying between floating islands"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-23
 platform: "PC"
 version: "ASA v103.5 (Dragontopia)"
 ---
@@ -72,6 +72,37 @@ Drathorak is not a wild tame you can simply knock out. Wildcard calls it "an anc
 
 The Elemental Sanctum also has brief **Energy Shutdowns** — windows in which you can fight the Stone Army over Elemental Veins. Three repeatable outpost encounters run against the same enemy: **Fortress Assault**, **Free the Dragons** and **Wounded Dragon Rescue**. The middle one has you beat Stone Dragon minibosses for keys and release captive dragons.
 
+## How to tame a Zuffin
+
+Zuffin is the odd one out: a shoulder-sized drake you wear or hold rather than a saddle mount, and its "trial" is three short ability minigames instead of a combat gauntlet. Wildcard's own notes touch it twice — **v102.5 expanded Zuffin spawns across Dragontopia's biomes**, and **v103.5 capped the taming colour sequence at four steps** — which is everything official. The routine below is the player-documented method on Dododex and should be read as community data, not a Wildcard tutorial.
+
+**Before you start**
+
+- **Food:** Raw Meat, Cooked Meat, Raw Prime Meat, Cooked Prime Meat or Raw Mutton. Players report all five work the same.
+- Put one taming food in the **last slot of your hotbar**, and keep more in your inventory to drop.
+- Bring a **Qilin** (or another vacuum-capable tame) on follow — it makes the egg step much easier, which is the most common player tip for this tame.
+
+**The taming loop**
+
+1. **Find one.** The original community spots were the upper-right of the map around the Stormspire Crags "electric islands"; since v102.5 they are spread across the map's biomes.
+2. **Lure it with meat.** Drop a single piece of meat on the ground near the Zuffin. It flies down, eats, and hangs around.
+3. **Pick it up.** Approach the eating Zuffin and pick it up — this starts the three timed minigames.
+4. **Minigame 1 — ride:** let the Zuffin carry you a short distance or glide (crouch glides).
+5. **Minigame 2 — colours:** watch the sequence of colours that flashes on screen, fly to the nearby eggs of the matching colours, switch Zuffin to weapon mode and have it inhale those eggs in the same order. v103.5 limits the sequence to four steps.
+6. **Minigame 3 — damage:** throw Zuffin like a grenade at nearby creatures until the damage meter fills. Players note that hitting your own tames counts.
+7. **Feed it.** When the minigames clear, feed one food item, then repeat the loop until the bar fills.
+
+**Feedings required (Dododex player data)**
+
+| Zuffin level | Feedings |
+|---|---|
+| 1–16 | 2 |
+| 17+ | 3 |
+
+**What it does once tamed:** Wildcard's Community Crunch 536 describes the Zuffin as a pocket dragon that "will glide you to safety and take hit after hit for you with his shield", and that you then "pluck him off your shoulder and chuck him" as an attack. Player reports list bite, spit, throw, shield and vacuum abilities, and say the vacuum can gather berries, fibre, silk, rare flowers, Aberrant mushrooms and organic polymer.
+
+**Spawn command:** neither Studio Wildcard's notes nor Dododex's Zuffin page publish a console spawn code for it at the time of writing, so there is no code we can give you to verify. The two official spawn changes are the ones above (v102.5 expanded biomes, v103.5 taming sequence cap).
+
 ## Where the map fits
 
 Dragontopia is a **separate paid DLC** for ARK: Survival Ascended, not part of the base game. It is a set of floating islands split into five areas: **Elder Tree Wilds, Stormspire Crags, Scarlet Frostlands, Ashbloom Peaks** and the **Elemental Sanctum** at the top. Flying between them relies on the wind currents unlocked by relighting Watchtowers; the sky-building side (Sky Platforms, Air Shipyard and airships) is covered in the [materials guide](/guides/ark-survival-ascended/dragontopia-materials/).
@@ -92,6 +123,14 @@ They are the same creatures, but they now spawn only on the Dragontopia map. The
 
 Drathorak becomes available only after beating the map's final boss at the Elemental Sanctum's Dragon Altar. You cannot tame it as an ordinary wild creature from the start.
 
+### Where do you find Zuffin in Dragontopia?
+
+Players first found them in the upper-right of the map around the Stormspire Crags "electric islands". Studio Wildcard's v102.5 patch notes then expanded Zuffin spawns across Dragontopia's biomes, so the whole map is now fair game.
+
+### Is Zuffin rideable?
+
+It is a shoulder mount, not a saddle mount: you wear or hold it. During the taming minigame it does carry you for a short glide, and players report its abilities include a bite, a spit, a shield, a throw and a vacuum.
+
 ### Is Dragontopia free with ARK: Survival Ascended?
 
 No. It is a separate paid DLC. It launched alongside ASA v101.8 on 11 December 2026, and the same update carried day-one content for the separate ARK: Galaxy Wars purchase.
@@ -100,11 +139,13 @@ No. It is a separate paid DLC. It launched alongside ASA v101.8 on 11 December 2
 
 - [How to Tame the Qilin in ARK Dragontopia](/guides/ark-survival-ascended/qilin-taming/)
 - [Dragontopia Materials: Dragon Saddles and the Drake Claw](/guides/ark-survival-ascended/dragontopia-materials/)
+- [ARK Dragontopia Sap: Where to Get Sap & Tree Sap Tap](/guides/ark-survival-ascended/dragontopia-sap/)
+- [ARK Dragontopia Element: How to Get Element at Veins](/guides/ark-survival-ascended/dragontopia-element/)
 - [ARK: Survival Ascended Hub](/games/ark-survival-ascended/)
 
 ## Sources and verification note
 
-Creature list, official roles, v101.8 changes, Watchtower/Dragon Horn/skill-tree mechanics and the Drathorak unlock chain checked 2026-12-17 against Studio Wildcard's ASA v101.8 release notes on Steam (11 December 2026) and the ARK: Dragontopia DLC listing. Wildcard has not published spawn coordinates or creature stats, so this guide deliberately omits exact spawn points and stat numbers. Gameplay details can change with hotfixes — verify against the current build before relying on a specific step.
+Creature list, official roles, v101.8 changes, Watchtower/Dragon Horn/skill-tree mechanics and the Drathorak unlock chain checked 2026-12-17 against Studio Wildcard's ASA v101.8 release notes on Steam (11 December 2026) and the ARK: Dragontopia DLC listing. Zuffin taming steps, foods and feeding counts are player-documented on Dododex (checked 2026-12-23); the two official Zuffin changes (v102.5 expanded spawns, v103.5 four-step colour sequence) come from Studio Wildcard's patch notes for those builds, and Community Crunch 536 is the source for the pocket-dragon description. Wildcard has not published spawn coordinates or creature stats, so this guide deliberately omits exact spawn points and stat numbers. Gameplay details can change with hotfixes — verify against the current build before relying on a specific step.
 
 ## Image credits
 

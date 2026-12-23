@@ -10,7 +10,7 @@ author: "666666UC"
 cover: /images/covers/dragontopia-materials.webp
 coverAlt: "ARK Dragontopia official screenshot of an airship flying over floating islands"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-23
 platform: "PC"
 version: "ASA v103.5 (Dragontopia)"
 ---
@@ -59,6 +59,10 @@ Relighting Watchtowers is what links the floating islands with new wind currents
 
 The map's five areas are **Elder Tree Wilds, Stormspire Crags, Scarlet Frostlands, Ashbloom Peaks** and the **Elemental Sanctum** at the top. Resource locations are not published by the developers — expect to explore each biome rather than follow an official map legend. See the [creature guide](/guides/ark-survival-ascended/dragontopia-creatures/) for which dragons are tied to which regions.
 
+## Where Sap fits into the material list
+
+Sap is the quiet bottleneck behind two recipes the map's tames need: **Sweet Vegetable Cake** and **Superior Kibble**. Since **v102.5, Crystal Cacti yield Sap when harvested**, and the bushy Joshua-style trees in the north-east can take a **Tree Sap Tap** (level 36; 100 Metal or Scrap Metal plus 40 Cementing Paste). Community maps also list harvest nodes around the Elemental Sanctum. We keep the full breakdown, tap recipe and coordinates on the dedicated page: [ARK Dragontopia Sap: where to get Sap and the Tree Sap Tap](/guides/ark-survival-ascended/dragontopia-sap/).
+
 ## Galaxy Wars day-one items are separate
 
 **ARK: Galaxy Wars is a separate purchase**, not included with Dragontopia. Its day-one content adds a **Federation Power Suit** and matching TEK Rifle skin, a **Dropship** that carries your squad and tames, and a **Creature Recall Beacon** structure. None of these are part of the Dragontopia saddle or Drake Claw recipe change — do not buy Galaxy Wars expecting it to unlock the Dragontopia materials.
@@ -91,6 +95,7 @@ No. The resources are on the Dragontopia map and the recipes are tied to it, so 
 
 - [All 12 Dragontopia Dragons and How to Tame Each One](/guides/ark-survival-ascended/dragontopia-creatures/)
 - [How to Tame the Qilin in ARK Dragontopia](/guides/ark-survival-ascended/qilin-taming/)
+- [ARK Dragontopia Sap: Where to Get Sap & Tree Sap Tap](/guides/ark-survival-ascended/dragontopia-sap/)
 - [ARK: Survival Ascended Hub](/games/ark-survival-ascended/)
 
 ## Sources and verification note

@@ -10,7 +10,7 @@ cover: /images/covers/dragontopia-creatures.webp
 coverAlt: "ARK Dragontopia official screenshot of dragons flying between floating islands"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
 version: "ASA v103.5 (Dragontopia)"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-23
 ---
 
 # ARK: Survival Ascended
@@ -19,6 +19,10 @@ Guides for **ARK: Survival Ascended (ASA)**, the Unreal Engine 5 remake of ARK: 
 
 ## Latest guides
 
+- [ARK Winter Wonderland 2026: Raptor Claus, Jolly Stone Army Ship & Best Coal Farm](/guides/ark-survival-ascended/winter-wonderland-2026/) — event dates, the Nice list, Gacha Claus, the new Chibis and the fastest Coal routes.
+- [ARK Winter Wonderland 2026 Spawn Commands & GFI Codes](/guides/ark-survival-ascended/winter-wonderland-spawn-commands/) — every Mistletoe, Coal, Gacha Claus, Abominable Snowman and Reindeer code on one page.
+- [ARK Dragontopia Sap: Where to Get Sap & Tree Sap Tap](/guides/ark-survival-ascended/dragontopia-sap/) — Crystal Cacti, the north-east trees, tap costs and the Sanctum node map.
+- [ARK Dragontopia Element: How to Get Element at Veins](/guides/ark-survival-ascended/dragontopia-element/) — Element Veins, the three-wave defence, Drathorak's drops and the Element vs Element Alchemy Crystal mix-up.
 - [All 12 Dragontopia Dragons and How to Tame Each One](/guides/ark-survival-ascended/dragontopia-creatures/) — the nine new creatures plus Umbra, Lumina and Gargantar, with official roles and unlock conditions.
 - [How to Tame the Qilin in ARK Dragontopia](/guides/ark-survival-ascended/qilin-taming/) — the riding tame, step by step, with community-measured numbers clearly labelled.
 - [Dragontopia Materials: Dragon Saddles and the Drake Claw](/guides/ark-survival-ascended/dragontopia-materials/) — what v101.8 changed about existing dragon gear, and the map's new resource-linked systems.

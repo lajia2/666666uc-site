@@ -13,7 +13,7 @@ imageCredit: "Official event art via Studio Wildcard (Community Crunch 536)"
 lastVerified: 2026-12-23
 platform: "PC"
 version: "ASA v103.5 (Winter Wonderland)"
-keywords: ["ark winter wonderland 2026", "raptor claus ark", "jolly stone army ship", "ark coal farm", "abominable snowman coal", "ark reindeer rockarrot"]
+keywords: ["ark winter wonderland 2026", "raptor claus ark", "ark winter wonderland chibis", "how to be nice ark", "ark gacha claus", "ark coal farm", "jolly stone army ship"]
 ---
 
 # ARK Winter Wonderland 2026: Raptor Claus, Jolly Stone Ship & Best Coal Farm
@@ -98,6 +98,51 @@ Separate from the drop route, the event's biggest single reward is a personal de
 
 If you push all the way to Super Naughty, bring turrets — hostile creatures spawn with the naughty gift. Whether milk and cookies change the reward is **unproven**; no clear effect has been demonstrated.
 
+## How to be nice: the Naughty/Nice meter explained
+
+Crafting a Raptor Claus Letter does more than start a delivery — community guides from the 2023–2025 events say it switches on a Naughty/Nice meter that decides what Claus leaves under your tree. Wildcard's 2026 announcement does not explain the meter, so everything below is **player-reported**, not official.
+
+1. **Craft the letter first.** With a lit Stone Fireplace and a Holiday Tree, spend **10 Coal and 10 Mistletoe** on one of the four letters (Saddle, Armor, Weapon or Dino). Player guides say the letter is consumed immediately and the process can be repeated once per in-game day.
+2. **Watch the indicator.** A Naughty / Neutral / Nice marker appears in the bottom-right corner of the screen after the letter is made (community-reported UI).
+3. **To go Nice:** kill aggressive creatures, carnivores, alphas, bosses, corrupted creatures and Revenants. Community sources report that alphas and Revenants move the meter fastest.
+4. **To go Naughty:** kill herbivores, babies or fleeing creatures. The classic trick is killing baby dinosaurs — one 2023 player guide suggested spawning a Bronto and running `SetBabyAge .01` on it. Community guides describe **nine tiers**, from Super Naughty up to Super Nice.
+5. **Sleep before midnight and stay in bed.** Claus arrives at 00:00 in-game and the gift appears beside the tree roughly five in-game minutes later (00:05 in player reports).
+
+The nicer the tier, the better the present; the naughty end hands out junk. Player reports from 2023 tied the very-naughty route to the Krampus costume. A Full-body Krampus Costume does appear on Wildcard's 2026 cosmetic list, but nothing official says it is handed out for being naughty, so treat that link as unconfirmed. If you only want the guaranteed loot, stay Neutral or Nice and treat the meter as a bonus on top of the coal farm above.
+
+## Gacha Claus: feed one Mistletoe or Coal per crystal
+
+Community Crunch 536 lists **Gacha Claus** among the 2026 event creatures but does not explain what he does. The mechanic is the one Wildcard described in earlier Winter Wonderland notes: *"Placing coal/mistletoe in the inventory of a wild Gacha Claus will cause it to grow crystals. The crystals have higher quality loot and a chance for chibis."*
+
+How the feed works, per the community wiki and player guides:
+
+- Put **one** Mistletoe or Coal in a wild Gacha Claus's inventory. He walks, sits, eats it, and crystals grow on his back until one drops for you.
+- Open the crystal from your own inventory with the use key. It turns into armor, weapons or Festive Dino Candy, with a chance at event items and Chibis.
+- **One is enough.** He will eat up to 10 if you dump a stack in, but the loot quality does not improve — the extra material is wasted.
+- **Check his back before feeding.** If no crystals are showing, he will eat your material and drop nothing. He regrows crystals by smacking nearby rocks and trees, so leave him near resources.
+- Clear wild creatures around him first: he gets agitated near other creatures, and predators can kill him.
+- Community wiki experiments report a better high-quality rate from Mistletoe than from Coal (a 2026 community guide cites a 30-crystal comparison where the Coal group came out clearly lower). That is player data, not a published drop table.
+
+If you want the materials themselves rather than crystals, skip Gacha Claus and farm Abominable Snowmen — see the coal table above.
+
+## Winter Wonderland 2026 Chibis: 7 new ones and how to get Chibis
+
+Community Crunch 536 lists seven **new** Chibis for 2026:
+
+| New Chibis in 2026 (official list) |
+|---|
+| Chibi Umbra |
+| Chibi Red Nosed Umbra |
+| Chibi Ossidon |
+| Chibi Cat |
+| Chibi Christmas Cat |
+| Chibi Burrowbuck |
+| Chibi Yi Ling |
+
+The returning line-up includes Raptor Claus, Hyaenadeer, Chibi-Gacha Claus, Chibi-Reindeer, White-Collar Kairuku and the Festive Bulbdog, Featherlight, Glowtail and Shinehorn pairs in Green and Red.
+
+**How to get Chibis.** Wildcard has not published a per-source drop table for 2026. In earlier Winter Wonderland notes the developer described two routes: **Raptor Claus's presents** ("Gifts some special items like holiday structures, some skins, color candies, and chibis") and **Gacha Claus crystals** ("a chance for chibis"). Chibis can be leveled up to increase your character level, so a duplicate is not wasted. Between the two, Gacha Claus is the one you can farm on demand with spare Mistletoe; presents are the free roll you get while running the midnight route.
+
 ## Mistakes to avoid
 
 - **Fighting an Abominable Snowman on foot early.** Its snowballs slow you and hit hard; use a big carnivore.
@@ -108,9 +153,17 @@ If you push all the way to Super Naughty, bring turrets — hostile creatures sp
 
 ## FAQ
 
-### When does ARK Winter Wonderland 2026 run?
+### When does ARK Winter Wonderland 2026 start and end?
 
-December 22, 2026 to January 11, 2027 on Official Servers. Studio Wildcard has not announced a specific UTC or ET start/end hour.
+It starts December 22, 2026 and ends January 11, 2027 on Official Servers. Studio Wildcard has not announced a specific UTC or ET start/end hour.
+
+### Why is Raptor Claus not dropping presents?
+
+Work through the checklist: he flies at **midnight in-game time**, not real-world midnight; presents drop only along his midnight-to-~02:00 pass (2025 player reports); on **Genesis Part 1** he appears only in the Ocean biome; and on a private server or single-player world the event mod **927090** must be installed and activated. Present boxes also despawn quickly and some land inside terrain where you cannot reach them, so look for the red trail in the sky and follow the line rather than waiting at a base.
+
+### How do I get on the Nice list for Raptor Claus?
+
+Craft a Raptor Claus Letter, then kill aggressive creatures — carnivores, alphas, bosses, corrupted creatures and Revenants — to push the community-reported Naughty/Nice meter toward Nice. Sleep in a bed beside a Holiday Tree before midnight and stay there. The full sequence is in the Naughty/Nice section above; the meter itself is player-reported, not documented by Wildcard.
 
 ### How much Coal does an Abominable Snowman drop?
 
@@ -134,4 +187,4 @@ Install mod **927090** ("Winter Wonderland") from the main menu's Mods tab and a
 
 ## Sources and verification note
 
-Event dates, official server rates, the Jolly Stone Army Ship, Raptor Claus timing and the official creature/item list were checked against **Studio Wildcard's Community Crunch 536 (December 19, 2026)** on survivetheark.com. Drop amounts, the straight-line gift route, the Reindeer Rockarrot QTE, the Grouch trade and the Raptor Claus Letter are **player-measured / community-reported** figures from the 2025 event, compiled by [Output Lag](https://outputlag.com/guides/ark-winter-wonderland-2026), [Dodoreaper](https://dodoreaper.com/ark-survival-ascended/wiki/dinos/reindeer), [oplay.cc](https://oplay.cc/ark/notes/mod-winter-wonderland) and the ARK community; Wildcard has published no 2026 per-creature drop table. Jolly Stone Army Ship drop counts, the exact event start/end hour and any milk-and-cookies bonus remain unconfirmed. Hotfixes and server settings change these numbers — verify on your own build. For the wider ASA line, see the [ARK: Survival Ascended hub](/games/ark-survival-ascended/).
+Event dates, official server rates, the Jolly Stone Army Ship, Raptor Claus timing, the 2026 Chibi list and the official creature/item list were checked against **Studio Wildcard's Community Crunch 536 (December 19, 2026)** on survivetheark.com. The Gacha Claus feed rule is quoted from earlier official Wildcard event notes (Community Crunch 211, Winter Wonderland 4), which describe the same crystal mechanic. Drop amounts, the straight-line gift route, the Reindeer Rockarrot QTE, the Grouch trade, the Raptor Claus Letter, the Naughty/Nice meter and the per-source Chibi routes are **player-measured / community-reported** figures from past events, compiled by [Output Lag](https://outputlag.com/guides/ark-winter-wonderland-2026), [Dodoreaper](https://dodoreaper.com/ark-survival-ascended/wiki/dinos/reindeer), [oplay.cc](https://oplay.cc/ark/notes/mod-winter-wonderland), the GachaClaus wiki entry and ARK community guides; Wildcard has published no 2026 per-creature drop table. Jolly Stone Army Ship drop counts, the exact event start/end hour, any milk-and-cookies bonus and the number of Naughty/Nice tiers remain unconfirmed. Hotfixes and server settings change these numbers — verify on your own build. For the wider ASA line, see the [ARK: Survival Ascended hub](/games/ark-survival-ascended/), and for admin spawn codes see the [Winter Wonderland spawn commands list](/guides/ark-survival-ascended/winter-wonderland-spawn-commands/).
