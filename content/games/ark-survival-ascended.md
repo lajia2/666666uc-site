@@ -10,7 +10,7 @@ cover: /images/covers/dragontopia-creatures.webp
 coverAlt: "ARK Dragontopia official screenshot of dragons flying between floating islands"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
 version: "ASA v103.5 (Dragontopia)"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 ---
 
 # ARK: Survival Ascended
@@ -19,6 +19,7 @@ Guides for **ARK: Survival Ascended (ASA)**, the Unreal Engine 5 remake of ARK: 
 
 ## Latest guides
 
+- [ARK Dragontopia Gold: Where to Find Gold Ore & Best Farm](/guides/ark-survival-ascended/dragontopia-gold/) — how to spot a Golden Isle, 5 reported GPS spots, node counts, smelting ratios and what Gold is for.
 - [ARK Winter Wonderland 2026: Raptor Claus, Jolly Stone Army Ship & Best Coal Farm](/guides/ark-survival-ascended/winter-wonderland-2026/) — event dates, the Nice list, Gacha Claus, the new Chibis and the fastest Coal routes.
 - [ARK Winter Wonderland 2026 Spawn Commands & GFI Codes](/guides/ark-survival-ascended/winter-wonderland-spawn-commands/) — every Mistletoe, Coal, Gacha Claus, Abominable Snowman and Reindeer code on one page.
 - [ARK Dragontopia Sap: Where to Get Sap & Tree Sap Tap](/guides/ark-survival-ascended/dragontopia-sap/) — Crystal Cacti, the north-east trees, tap costs and the Sanctum node map.

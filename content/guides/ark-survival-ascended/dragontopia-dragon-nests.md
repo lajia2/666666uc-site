@@ -71,6 +71,7 @@ Wildcard describes nests as part of the open skies and has not published coordin
 
 ## Related guides
 
+- [ARK Dragontopia Gold: Where to Find Gold Ore & Best Farm](/guides/ark-survival-ascended/dragontopia-gold/)
 - [ARK Dragontopia Potion Station: Ingredients and Potion Types](/guides/ark-survival-ascended/dragontopia-potion-station/)
 - [Every ARK Dragontopia Outpost and What Each One Rewards](/guides/ark-survival-ascended/dragontopia-outposts/)
 - [The Five Regions of ARK Dragontopia, Explained](/guides/ark-survival-ascended/dragontopia-regions/)

@@ -1,6 +1,6 @@
 ---
 title: "ARK Winter Wonderland 2026: Raptor Claus & Coal Farm"
-description: "ARK Winter Wonderland 2026 runs Dec 22 to Jan 11. Follow Raptor Claus's gift route, hunt the new Jolly Stone Army Ship, and farm Coal and Mistletoe fast."
+description: "ARK Winter Wonderland 2026 runs Dec 22 to Jan 11: Raptor Claus gift route, Jolly Stone Army Ship, gingerbread station skins, event colors and fast Coal farms."
 date: 2026-12-23
 draft: false
 games: ["ARK: Survival Ascended"]
@@ -10,10 +10,10 @@ author: "666666UC"
 cover: /images/covers/winter-wonderland-2026.webp
 coverAlt: "ARK Winter Wonderland 2026 official key art by Studio Wildcard showing a festive airship in snowy skies"
 imageCredit: "Official event art via Studio Wildcard (Community Crunch 536)"
-lastVerified: 2026-12-23
+lastVerified: 2026-12-24
 platform: "PC"
 version: "ASA v103.5 (Winter Wonderland)"
-keywords: ["ark winter wonderland 2026", "raptor claus ark", "ark winter wonderland chibis", "how to be nice ark", "ark gacha claus", "ark coal farm", "jolly stone army ship"]
+keywords: ["ark winter wonderland 2026", "raptor claus ark", "ark winter wonderland chibis", "how to be nice ark", "ark gacha claus", "ark coal farm", "jolly stone army ship", "ark winter wonderland colors", "ark winter wonderland gingerbread"]
 ---
 
 # ARK Winter Wonderland 2026: Raptor Claus, Jolly Stone Ship & Best Coal Farm
@@ -110,6 +110,18 @@ Crafting a Raptor Claus Letter does more than start a delivery — community gui
 
 The nicer the tier, the better the present; the naughty end hands out junk. Player reports from 2023 tied the very-naughty route to the Krampus costume. A Full-body Krampus Costume does appear on Wildcard's 2026 cosmetic list, but nothing official says it is handed out for being naughty, so treat that link as unconfirmed. If you only want the guaranteed loot, stay Neutral or Nice and treat the meter as a bonus on top of the coal farm above.
 
+## How to get Super Nice fast
+
+**Super Nice is the top of the community-reported nine-tier scale, and the meter moves per kill — so the fast route is picking the right targets, not killing more of the wrong ones.** Wildcard has never published the meter's numbers; everything in this section is player-reported from past events.
+
+1. **Craft the letter first, or nothing counts.** The meter only starts moving after you make a Raptor Claus Letter at a lit Stone Fireplace (10 Coal + 10 Mistletoe). Community guides say the letter is used up at once and the process can be repeated once per in-game day.
+2. **Kill alphas and Revenants.** Player testing ranks these as the fastest movers. Carnivores, bosses and corrupted creatures also push toward Nice, just more slowly.
+3. **Repeat the fastest loop you can.** Because alphas and Revenants count for the most, a strong tame killing alpha spawns beats picking off ordinary carnivores. Nobody has published how many kills a tier takes, so check the bottom-right marker and stop once it reads Super Nice.
+4. **Protect the meter on the way home.** A single baby or herbivore kill drops it again — fly home after you max out instead of fighting on foot through trash mobs.
+5. **Sleep before midnight and stay in bed.** Claus arrives at 00:00 in-game and the gift lands a few in-game minutes later; getting up early is the commonest way to lose it.
+
+At Super Nice the Raptor Claus Letter gift is at its best tier. Player guides tie the **Gingerbread Person costume** to the top of the Nice route and the Full-body Krampus Costume to Super Naughty; both costumes are on Wildcard's 2026 list, but neither link is official and both are described as a chance across repeated nights. If you go Super Naughty instead, expect hostile creatures — players report Arthropluera or Kaprosuchus — to spawn at your bed, plus junk loot such as Coal and Spoiled Meat.
+
 ## Gacha Claus: feed one Mistletoe or Coal per crystal
 
 Community Crunch 536 lists **Gacha Claus** among the 2026 event creatures but does not explain what he does. The mechanic is the one Wildcard described in earlier Winter Wonderland notes: *"Placing coal/mistletoe in the inventory of a wild Gacha Claus will cause it to grow crystals. The crystals have higher quality loot and a chance for chibis."*
@@ -143,6 +155,39 @@ The returning line-up includes Raptor Claus, Hyaenadeer, Chibi-Gacha Claus, Chib
 
 **How to get Chibis.** Wildcard has not published a per-source drop table for 2026. In earlier Winter Wonderland notes the developer described two routes: **Raptor Claus's presents** ("Gifts some special items like holiday structures, some skins, color candies, and chibis") and **Gacha Claus crystals** ("a chance for chibis"). Chibis can be leveled up to increase your character level, so a duplicate is not wasted. Between the two, Gacha Claus is the one you can farm on demand with spare Mistletoe; presents are the free roll you get while running the midnight route.
 
+## Winter Wonderland colors: 28 event colours and Festive Dino Candy
+
+During the event, wild creatures can spawn in a **28-colour festive palette** — reds, greens, whites and ice blues. Community palettes built from the event files name colours such as **Glacial, Powder Blue, Pine Green, Spruce Green, Deep Pink and Dino Albino**. What matters in practice:
+
+- **It is cosmetic.** Event colours do not change a creature's stats.
+- **Only newly spawned wild creatures get them.** Anything tamed before the event, and wild creatures already standing on the map, keep their original colours.
+- **It is a breeding window.** Taming low-level event-coloured creatures before January 11 is the usual way to move a rare colour into a breeding line.
+- **Festive Dino Candy is separate.** Player guides describe it as a consumable that temporarily changes a tamed creature's colour. It sits on the event item list with the Gift Box, Holiday Lights, Holiday Stocking, Holiday Tree, Wreath and Snowman, and it also comes out of Gacha Claus crystals (see above) — so spare Mistletoe is a colour source as well as a Chibi source.
+
+## Gingerbread stations: the 9 new 2026 skins
+
+Gingerbread is a skin theme in 2026, not a new building set. The headline items are **working gingerbread versions of nine crafting stations**; community guides compiled from the 2026 event files list these nine:
+
+| Gingerbread skin | Applied to |
+|---|---|
+| Gingerbread Replicator | Tek Replicator |
+| Gingerbread Fridge | Refrigerator |
+| Gingerbread Grill | Industrial Grill |
+| Gingerbread Forge | Refining Forge |
+| Gingerbread Fireplace | Stone Fireplace |
+| Gingerbread Smithy | Smithy |
+| Gingerbread Trough | Feeding Trough |
+| Gingerbread Fabricator | Fabricator |
+| Gingerbread Chembench | Chemistry Bench |
+
+How they work, per the same player sources (Wildcard publishes no walkthrough):
+
+- **Crafted at the Smithy** in its holiday tab and paid for with **Coal and Mistletoe** — the event's two currencies.
+- A skin **changes the look of a station you already own**; it is not a new placeable. The event's placeable items remain the Holiday Tree, Snowman, Holiday Stocking, Gift Box, Wreath and Holiday Lights.
+- Skins go to your cosmetics and, per player reports, **stay unlocked on that survivor** after January 11.
+
+The 2026 list also adds peppermint and gingerbread weapons (Peppermint Hatchet and Pickaxe, Gingerbread Sword, Peppermint Shield, Gingerbread Shotgun and Rifle), Owl, Gacha and Hesperornis cookie lamps, a Reindeer Costume and a Cookies emote. Returning from last year: the Gingerbread Structure Tileset, Chair, Bench, Table, Storagebox, Tribe Tower, Hot Cocoa Beer Barrel and Peppermint Rug.
+
 ## Mistakes to avoid
 
 - **Fighting an Abominable Snowman on foot early.** Its snowballs slow you and hit hard; use a big carnivore.
@@ -150,6 +195,7 @@ The returning line-up includes Raptor Claus, Hyaenadeer, Chibi-Gacha Claus, Chib
 - **Standing in a single hotbar stack for the Grouch trade.** It needs three separate Gift Box slots.
 - **Getting out of bed before delivery.** The gift appears a few in-game minutes after midnight.
 - **Leaving a Dragontopia base near Splinterstone Watchtower.** The December 22 terrain update can destroy structures there.
+- **Killing a herbivore or a baby after hitting Super Nice.** One kill drops the meter again — fly home instead of fighting on the way.
 
 ## FAQ
 
@@ -185,6 +231,18 @@ A 10% festive variant of the Stone Army Ship that spawns in Dragontopia's void. 
 
 Install mod **927090** ("Winter Wonderland") from the main menu's Mods tab and activate it in Mod Settings. Dedicated servers add `-mods=927090` to the launch arguments. No other setup is required.
 
+### How do you get Super Nice fast in Winter Wonderland?
+
+Craft a Raptor Claus Letter first so the meter can move, then kill alphas and Revenants — players report these move it fastest — and avoid herbivores, babies and fleeing creatures on the way home. Sleep in a bed beside your Holiday Tree before midnight to collect. The full sequence is in the Super Nice section above.
+
+### Why are wild dinosaurs red and green during Winter Wonderland?
+
+They spawned in the event's 28-colour festive palette, which applies only to wild creatures that spawn while the event is active. It is cosmetic — stats are unchanged — and it is a good window for taming a colour into a breeding line. Festive Dino Candy, from Gacha Claus crystals and event loot, recolours a tamed creature temporarily.
+
+### How do you get the gingerbread stations?
+
+Craft the skins in the Smithy's holiday tab with Coal and Mistletoe. The nine 2026 gingerbread skins cover the Tek Replicator, Refrigerator, Industrial Grill, Refining Forge, Stone Fireplace, Smithy, Feeding Trough, Fabricator and Chemistry Bench; they are working skins, so the station keeps its normal function.
+
 ## Sources and verification note
 
-Event dates, official server rates, the Jolly Stone Army Ship, Raptor Claus timing, the 2026 Chibi list and the official creature/item list were checked against **Studio Wildcard's Community Crunch 536 (December 19, 2026)** on survivetheark.com. The Gacha Claus feed rule is quoted from earlier official Wildcard event notes (Community Crunch 211, Winter Wonderland 4), which describe the same crystal mechanic. Drop amounts, the straight-line gift route, the Reindeer Rockarrot QTE, the Grouch trade, the Raptor Claus Letter, the Naughty/Nice meter and the per-source Chibi routes are **player-measured / community-reported** figures from past events, compiled by [Output Lag](https://outputlag.com/guides/ark-winter-wonderland-2026), [Dodoreaper](https://dodoreaper.com/ark-survival-ascended/wiki/dinos/reindeer), [oplay.cc](https://oplay.cc/ark/notes/mod-winter-wonderland), the GachaClaus wiki entry and ARK community guides; Wildcard has published no 2026 per-creature drop table. Jolly Stone Army Ship drop counts, the exact event start/end hour, any milk-and-cookies bonus and the number of Naughty/Nice tiers remain unconfirmed. Hotfixes and server settings change these numbers — verify on your own build. For the wider ASA line, see the [ARK: Survival Ascended hub](/games/ark-survival-ascended/), and for admin spawn codes see the [Winter Wonderland spawn commands list](/guides/ark-survival-ascended/winter-wonderland-spawn-commands/).
+Re-checked 2026-12-24. The 2026 skin list (including the nine gingerbread crafting stations, cookie lamps and weapon skins), the 28-colour palette, the Super Nice / Super Naughty behaviour and Festive Dino Candy are **player-compiled** from [Output Lag's Winter Wonderland 2026 guide](https://outputlag.com/guides/ark-winter-wonderland-2026) (updated 20 December 2026, cross-checked against Community Crunch 536) and the [oplay.cc event mod notes](https://oplay.cc/ark/notes/mod-winter-wonderland); Wildcard has published no per-skin recipe list, no meter numbers and no colour table. Event dates, official server rates, the Jolly Stone Army Ship, Raptor Claus timing, the 2026 Chibi list and the official creature/item list were checked against **Studio Wildcard's Community Crunch 536 (December 19, 2026)** on survivetheark.com. The Gacha Claus feed rule is quoted from earlier official Wildcard event notes (Community Crunch 211, Winter Wonderland 4), which describe the same crystal mechanic. Drop amounts, the straight-line gift route, the Reindeer Rockarrot QTE, the Grouch trade, the Raptor Claus Letter, the Naughty/Nice meter and the per-source Chibi routes are **player-measured / community-reported** figures from past events, compiled by [Output Lag](https://outputlag.com/guides/ark-winter-wonderland-2026), [Dodoreaper](https://dodoreaper.com/ark-survival-ascended/wiki/dinos/reindeer), [oplay.cc](https://oplay.cc/ark/notes/mod-winter-wonderland), the GachaClaus wiki entry and ARK community guides; Wildcard has published no 2026 per-creature drop table. Jolly Stone Army Ship drop counts, the exact event start/end hour, any milk-and-cookies bonus and the number of Naughty/Nice tiers remain unconfirmed. Hotfixes and server settings change these numbers — verify on your own build. For the wider ASA line, see the [ARK: Survival Ascended hub](/games/ark-survival-ascended/), and for admin spawn codes see the [Winter Wonderland spawn commands list](/guides/ark-survival-ascended/winter-wonderland-spawn-commands/).
