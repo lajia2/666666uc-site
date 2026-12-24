@@ -9,6 +9,7 @@ genre: "Survival"
 categories: ["Games"]
 layout: single
 lastVerified: 2026-12-24
+lastmod: 2026-12-24
 platform: "PC / Console"
 ---
 
@@ -48,4 +49,4 @@ Start here: **pick Mystery Lake for your first survival run, treat warmth as a r
 
 The Long Dark's systems are stable, but its practical knowledge — where to warm up, which region forgives mistakes, how conditions stack — is scattered across short forum posts and outdated videos. A maintained checklist and decision table is more useful than another encyclopedic wiki page.
 
-Last verified: 2026-12-14. Region names and condition mechanics are checked against the current Survival Mode; difficulty-specific differences are called out in each guide.
+Last verified: 2026-12-24. Region names and condition mechanics are checked against the current Survival Mode; difficulty-specific differences are called out in each guide. The Iron Road DLC section is checked against Steam store and news posts dated 27 October and 8 December 2026.

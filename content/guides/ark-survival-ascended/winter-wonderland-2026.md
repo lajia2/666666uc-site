@@ -11,6 +11,7 @@ cover: /images/covers/winter-wonderland-2026.webp
 coverAlt: "ARK Winter Wonderland 2026 official key art by Studio Wildcard showing a festive airship in snowy skies"
 imageCredit: "Official event art via Studio Wildcard (Community Crunch 536)"
 lastVerified: 2026-12-24
+lastmod: 2026-12-24
 platform: "PC"
 version: "ASA v103.5 (Winter Wonderland)"
 keywords: ["ark winter wonderland 2026", "raptor claus ark", "ark winter wonderland chibis", "how to be nice ark", "ark gacha claus", "ark coal farm", "jolly stone army ship", "ark winter wonderland colors", "ark winter wonderland gingerbread"]

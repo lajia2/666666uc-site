@@ -10,7 +10,8 @@ author: "666666UC"
 cover: /images/covers/dragontopia-dragon-nests.webp
 coverAlt: "ARK Dragontopia official screenshot of a dragon beside a golden structure"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-24
+lastmod: 2026-12-24
 platform: "PC"
 version: "ASA v103.5 (Dragontopia)"
 ---
