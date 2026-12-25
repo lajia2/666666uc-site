@@ -10,7 +10,8 @@ cover: /images/covers/dragontopia-creatures.webp
 coverAlt: "ARK Dragontopia official screenshot of dragons flying between floating islands"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
 version: "ASA v103.5 (Dragontopia)"
-lastVerified: 2026-12-24
+lastVerified: 2026-12-25
+lastmod: 2026-12-25
 ---
 
 # ARK: Survival Ascended
@@ -19,6 +20,9 @@ Guides for **ARK: Survival Ascended (ASA)**, the Unreal Engine 5 remake of ARK: 
 
 ## Latest guides
 
+- [ARK Dragontopia Oil Locations: Snow, Volcano & Cave Spots](/guides/ark-survival-ascended/dragontopia-oil-locations/) — six reported oil spots, biome rules, the right tools and the long-term vein option.
+- [ARK Dragontopia Best Base Locations: 5 Safe Spots](/guides/ark-survival-ascended/dragontopia-base-locations/) — a decision table by biome, coordinates for PvE spots and the 22 December watchtower risk.
+- [ARK Dragontopia Cementing Paste: Fast Farm Spots & Uses](/guides/ark-survival-ascended/dragontopia-cementing-paste/) — the verified recipe, Beelzebufo and beaver dam routes, and what paste builds.
 - [ARK Dragontopia Gold: Where to Find Gold Ore & Best Farm](/guides/ark-survival-ascended/dragontopia-gold/) — how to spot a Golden Isle, 5 reported GPS spots, node counts, smelting ratios and what Gold is for.
 - [ARK Winter Wonderland 2026: Raptor Claus, Jolly Stone Army Ship & Best Coal Farm](/guides/ark-survival-ascended/winter-wonderland-2026/) — event dates, the Nice list, Gacha Claus, the new Chibis and the fastest Coal routes.
 - [ARK Winter Wonderland 2026 Spawn Commands & GFI Codes](/guides/ark-survival-ascended/winter-wonderland-spawn-commands/) — every Mistletoe, Coal, Gacha Claus, Abominable Snowman and Reindeer code on one page.
