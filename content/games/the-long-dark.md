@@ -8,8 +8,8 @@ game: "The Long Dark"
 genre: "Survival"
 categories: ["Games"]
 layout: single
-lastVerified: 2026-12-24
-lastmod: 2026-12-24
+lastVerified: 2026-12-26
+lastmod: 2026-12-26
 platform: "PC / Console"
 ---
 
@@ -30,6 +30,7 @@ Start here: **pick Mystery Lake for your first survival run, treat warmth as a r
 ## Start here
 
 - [The Long Dark Iron Road DLC: Release Date, Platforms & Map](/guides/the-long-dark/iron-road/) — what the expansion includes today, the five Cauldron Island islands, price and console timing.
+- [The Long Dark Feats Guide: All Feats Ranked](/guides/the-long-dark/feats-ranked/) — all 13 feats, unlock conditions, progression rules and feat slots by difficulty; fully rechecked 26 December 2026.
 - [The Long Dark Best Starting Regions for Beginners](/guides/the-long-dark/best-starting-regions/)
 - [The Long Dark Cold Management Guide](/guides/the-long-dark/cold-management/)
 - [The Long Dark How to Cure Every Condition](/guides/the-long-dark/cure-conditions/)

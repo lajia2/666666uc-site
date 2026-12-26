@@ -10,8 +10,8 @@ cover: /images/covers/dragontopia-creatures.webp
 coverAlt: "ARK Dragontopia official screenshot of dragons flying between floating islands"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
 version: "ASA v103.5 (Dragontopia)"
-lastVerified: 2026-12-25
-lastmod: 2026-12-25
+lastVerified: 2026-12-26
+lastmod: 2026-12-26
 ---
 
 # ARK: Survival Ascended
@@ -19,6 +19,8 @@ lastmod: 2026-12-25
 Guides for **ARK: Survival Ascended (ASA)**, the Unreal Engine 5 remake of ARK: Survival Evolved. Our ASA coverage focuses on the **Dragontopia** DLC (released 11 December 2026 with ASA v101.8): creature lists, taming methods and resource-gear changes, verified against Studio Wildcard's release notes rather than community guesswork.
 
 ## Latest guides
+- [ARK Dragontopia Magmasaur Eggs: 3 Nest Spots & Farm](/guides/ark-survival-ascended/dragontopia-magmasaur-eggs/) — 63 game-file nest spots in six groups, the three creator waypoints and what patch 102.5 actually added.
+- [Where to Find ARK Dragontopia Loot Crates](/guides/ark-survival-ascended/dragontopia-loot-crates/) — outer-island stone-egg crates, the treasure bottle chain and two conflicting creator farm rankings.
 
 - [ARK Dragontopia Oil Locations: Snow, Volcano & Cave Spots](/guides/ark-survival-ascended/dragontopia-oil-locations/) — six reported oil spots, biome rules, the right tools and the long-term vein option.
 - [ARK Dragontopia Best Base Locations: 5 Safe Spots](/guides/ark-survival-ascended/dragontopia-base-locations/) — a decision table by biome, coordinates for PvE spots and the 22 December watchtower risk.

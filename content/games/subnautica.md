@@ -8,7 +8,8 @@ game: "Subnautica"
 genre: "Survival"
 categories: ["Games"]
 layout: single
-lastVerified: 2026-12-14
+lastVerified: 2026-12-26
+lastmod: 2026-12-26
 platform: "PC / Console"
 ---
 
@@ -26,6 +27,7 @@ Start here: **stay in the Safe Shallows, scan every fragment you see, build a Sc
 | Documented here | Fragments, base sites, early survival, leviathan routes |
 
 ## Start here
+- [Subnautica Leviathans: All Types, Sizes & Map](/guides/subnautica/subnautica-leviathans/) — the full leviathan size comparison for The Crater and Sector Zero, with names and biome associations.
 
 - [Subnautica All Fragment Locations Guide](/guides/subnautica/all-fragment-locations/)
 - [Subnautica All Wreck Locations by Biome](/guides/subnautica/wreck-locations/)

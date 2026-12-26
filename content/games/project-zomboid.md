@@ -8,7 +8,8 @@ game: "Project Zomboid"
 genre: "Survival"
 categories: ["Games"]
 layout: single
-lastVerified: 2026-12-21
+lastVerified: 2026-12-26
+lastmod: 2026-12-26
 platform: "PC"
 ---
 
@@ -26,6 +27,7 @@ Start here: **pick a low-pressure town (Riverside or Rosewood), secure water and
 | Documented here | B42 new towns, beginner bases, blacksmithing |
 
 ## Start here
+- [Project Zomboid B42 Traits: Full List & Best Picks](/guides/project-zomboid/pz-b42-traits/) — positive, negative and job-only traits, point costs and which negative traits players consider cheap.
 
 - [Project Zomboid B42 New Towns Compared: Brandenburg & Ekron](/guides/project-zomboid/b42-new-towns/)
 - [Project Zomboid B42 Best Bases for Beginners: Riverside](/guides/project-zomboid/b42-base-locations/)
