@@ -8,8 +8,8 @@ game: "The Long Dark"
 genre: "Survival"
 categories: ["Games"]
 layout: single
-lastVerified: 2026-12-26
-lastmod: 2026-12-26
+lastVerified: 2026-12-28
+lastmod: 2026-12-28
 platform: "PC / Console"
 ---
 
@@ -35,6 +35,7 @@ Start here: **pick Mystery Lake for your first survival run, treat warmth as a r
 - [The Long Dark Cold Management Guide](/guides/the-long-dark/cold-management/)
 - [The Long Dark How to Cure Every Condition](/guides/the-long-dark/cure-conditions/)
 - [How to Handle Hostile Wildlife](/guides/the-long-dark/hostile-wildlife/)
+- [Rest and Recover Condition in The Long Dark: A Guide](/guides/the-long-dark/rest-recover-condition/) — how rest and recovery interact with condition loss.
 
 ## Content matrix
 
@@ -50,4 +51,4 @@ Start here: **pick Mystery Lake for your first survival run, treat warmth as a r
 
 The Long Dark's systems are stable, but its practical knowledge — where to warm up, which region forgives mistakes, how conditions stack — is scattered across short forum posts and outdated videos. A maintained checklist and decision table is more useful than another encyclopedic wiki page.
 
-Last verified: 2026-12-26. Region names and condition mechanics are checked against the current Survival Mode; difficulty-specific differences are called out in each guide. The Iron Road DLC section is checked against Steam store and news posts dated 27 October and 8 December 2026.
+Last verified: 2026-12-28. Region names and condition mechanics are checked against the current Survival Mode; difficulty-specific differences are called out in each guide. The Iron Road DLC section is checked against Steam store and news posts dated 27 October and 8 December 2026.

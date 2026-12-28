@@ -8,8 +8,8 @@ game: "Subnautica"
 genre: "Survival"
 categories: ["Games"]
 layout: single
-lastVerified: 2026-12-26
-lastmod: 2026-12-26
+lastVerified: 2026-12-28
+lastmod: 2026-12-28
 platform: "PC / Console"
 ---
 
@@ -33,6 +33,9 @@ Start here: **stay in the Safe Shallows, scan every fragment you see, build a Sc
 - [Subnautica All Wreck Locations by Biome](/guides/subnautica/wreck-locations/)
 - [Subnautica Best Base Locations](/guides/subnautica/best-base-locations/)
 - [Subnautica Early Game Survival Guide](/guides/subnautica/early-game-survival/)
+- [Subnautica Ending Explained: What Happens at the End](/guides/subnautica/story-ending/) — the story conclusion and what it means for the ending sequence.
+- [Subnautica Base Parts Guide: What Each Room Does](/guides/subnautica/base-parts/) — room and module functions before you commit to a base layout.
+- [Cyclops or Prawn Suit in Subnautica? Which to Build First](/guides/subnautica/cyclops-vs-prawn/) — a build-order decision between the two late-game vehicles.
 
 ## Content matrix
 
@@ -48,4 +51,4 @@ Start here: **stay in the Safe Shallows, scan every fragment you see, build a Sc
 
 Subnautica hides its progression behind scanable fragments and depth gates. That creates dozens of concrete long-tail questions — "where is the third Prawn Suit fragment", "is this wreck safe at 200 m" — which deserve maintained, map-oriented answers rather than a single broad wiki article.
 
-Last verified: 2026-12-14. Coordinates and depths are approximate and vary slightly by build; each guide states when a location is randomized.
+Last verified: 2026-12-28. Coordinates and depths are approximate and vary slightly by build; each guide states when a location is randomized.
