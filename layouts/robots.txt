@@ -1,5 +1,9 @@
-# Pagination pages are handled by noindex,follow meta robots; keep them crawlable.
+# Real pagination pages (page/2+) are handled by noindex,follow meta robots; keep them crawlable.
+# Hugo also emits page/1 redirect stubs (meta refresh + canonical) for every list page.
+# Those stubs are outside the sitemap and have no internal links: block them to save crawl budget.
 User-agent: *
 Allow: /
+Disallow: /page/1/
+Disallow: /*/page/1/
 
 Sitemap: {{ "sitemap.xml" | absURL }}
