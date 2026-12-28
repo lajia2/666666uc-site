@@ -1,21 +1,27 @@
 ---
-title: "All 12 Dragontopia Dragons and How to Tame Each One"
-description: "Every Dragontopia creature in ARK: Survival Ascended: the 9 new tames plus Umbra, Lumina and Gargantar, with each one's role and how its taming trial works."
+title: "ARK Dragontopia Dragons — All 12 Tames and Their Trials"
+description: "ARK Dragontopia dragons: all 12 tames, their official roles, how each trial works, and the Zuffin minigames, with official-versus-community facts separated."
 date: 2026-12-17
+lastVerified: 2026-12-28
+lastmod: 2026-12-28
 draft: false
 games: ["ARK: Survival Ascended"]
+game: "ARK: Survival Ascended"
+genre: "Survival"
 categories: ["Guides"]
-tags: ["Dragontopia", "Creatures", "Taming"]
+tags: ["Dragontopia", "Creatures", "Taming", "Dragons"]
 author: "666666UC"
 cover: /images/covers/dragontopia-creatures.webp
 coverAlt: "ARK Dragontopia official screenshot of dragons flying between floating islands"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-23
 platform: "PC"
 version: "ASA v103.5 (Dragontopia)"
+keywords: ["ark dragontopia dragons", "all dragontopia dragons", "dragontopia all dragons", "ark dragontopia how to tame dragon", "dragontopia dragon list", "ark dragontopia dragon trials", "dragontopia drathorak"]
 ---
 
-**ARK: Dragontopia lists 12 tameable creatures — nine added in ASA v101.8 on 11 December 2026, plus Umbra, Lumina and Gargantar, which already existed and now spawn only on this map.** Every dragon has its own taming trial, so there is no single universal method. This page collects all 12 with their official roles, how each one is unlocked, and where the systems around them fit.
+# ARK Dragontopia Dragons — All 12 Tames and Their Trials
+
+**The ARK Dragontopia dragons list has 12 creatures — nine added with ASA v101.8, plus Umbra, Lumina and Gargantar, which already existed and now spawn only on this map.** Every dragon has its own taming trial, so there is no single universal method. This page collects all 12 with their official roles, how each one is unlocked, and where the systems around them fit.
 
 {{< figure src="/images/screenshots/dragontopia-creatures/1.webp" alt="ARK Dragontopia official screenshot of a coloured dragon perched on a cliff" caption="Each dragon class has its own taming challenge rather than one shared method." >}}
 
@@ -40,9 +46,28 @@ Nine are new to v101.8; three are existing creatures moved onto the new map. "Ro
 
 Two entries are not dragons in the usual sense: **Qilin** is described as a "wind-dancing steed", and **Zuffin** is small enough to carry. Wildcard still lists both alongside the dragons.
 
+## All ARK Dragontopia dragons by role
+
+The full table above is the official roster. If you are comparing all Dragontopia dragons to decide which one to chase first, group them by the job Wildcard describes:
+
+| Job | Creatures | Where to go next |
+|---|---|---|
+| Healing support and roots | Silvanor | [Silvanor taming: offerings, nest and Root Aura](/guides/ark-survival-ascended/dragontopia-silvanor-taming/) |
+| Midair crystal grabs and stunning lightning | Vitryon | [Which dragon to tame first](/guides/ark-survival-ascended/dragontopia-best-dragon/) |
+| Freezing rain, ice spikes and shatter bite | Nanuqo | [Which dragon to tame first](/guides/ark-survival-ascended/dragontopia-best-dragon/) |
+| Area fire and finishing weakened flyers | Pyraxus | [Which dragon to tame first](/guides/ark-survival-ascended/dragontopia-best-dragon/) |
+| Shoulder pet, egg theft, shield and quill-bomb | Zuffin | [How to tame a Zuffin](#how-to-tame-a-zuffin) on this page |
+| Land-and-sky mount, dashes, crafting from the saddle | Qilin | [How to tame the Qilin](/guides/ark-survival-ascended/qilin-taming/) |
+| Petrify, stone domes and tandem flight | Khoron | [Which dragon to tame first](/guides/ark-survival-ascended/dragontopia-best-dragon/) |
+| Berserker that grows stronger as it takes damage | Xeranox | [Which dragon to tame first](/guides/ark-survival-ascended/dragontopia-best-dragon/) |
+| Night speed, light arcs and sky behemoth | Umbra, Lumina, Gargantar | [The three that changed](#the-three-that-changed-umbra-lumina-gargantar) on this page |
+| Endgame colossus | Drathorak | [How to unlock Drathorak](/guides/ark-survival-ascended/drathorak-final-boss/) |
+
+For the shared rules behind the individual trials, see [How Taming Trials Work](/guides/ark-survival-ascended/dragontopia-taming-trials/); for the skill paths each dragon class unlocks, see [Skill Trees and Milestones](/guides/ark-survival-ascended/dragontopia-skill-trees/).
+
 ## How taming actually works here
 
-Dragontopia's own description says "every dragon in Dragontopia demands its own trial of courage." That is a design statement, not a single mechanic — the trials differ by creature, and **Wildcard has not published a universal taming formula, spawn coordinates or creature stats**. Treat any exact coordinates or stat tables you find as player-made data, not official values.
+Searches for how to tame dragon in Dragontopia usually expect one universal method. Dragontopia's own description says "every dragon in Dragontopia demands its own trial of courage." That is a design statement, not a single mechanic — the trials differ by creature, and **Wildcard has not published a universal taming formula, spawn coordinates or creature stats**. Treat any exact coordinates or stat tables you find as player-made data, not official values.
 
 What *is* officially documented:
 
@@ -115,6 +140,14 @@ Dragontopia is a **separate paid DLC** for ARK: Survival Ascended, not part of t
 
 Twelve creatures are on the official list: nine new tameable creatures added in v101.8, plus Umbra, Lumina and Gargantar, which now spawn only on Dragontopia. Drathorak is the endgame boss reward rather than a standard wild tame.
 
+### Which ARK Dragontopia dragons can you tame?
+
+Eleven of the twelve are tames through trials or riding challenges: Silvanor, Vitryon, Nanuqo, Pyraxus, Zuffin, Qilin, Khoron, Xeranox, Umbra, Lumina and Gargantar. Drathorak is the exception — it becomes available only after beating the map's final boss. Wildcard has not published a universal taming formula, so each trial is documented separately.
+
+### What is the easiest Dragontopia dragon to tame first?
+
+There is no official difficulty rating, so this site does not rank them as developer fact. Start with the [role table above](#all-ark-dragontopia-dragons-by-role) and the [which dragon to tame first](/guides/ark-survival-ascended/dragontopia-best-dragon/) decision guide, which separates official roles from player-reported advice.
+
 ### Are Umbra, Lumina and Gargantar still tamed the same way?
 
 They are the same creatures, but they now spawn only on the Dragontopia map. Their early-access saddle recipes and the Drake Claw now also need Dragontopia resources, so plan on gathering new materials before re-gearing them.
@@ -133,10 +166,11 @@ It is a shoulder mount, not a saddle mount: you wear or hold it. During the tami
 
 ### Is Dragontopia free with ARK: Survival Ascended?
 
-No. It is a separate paid DLC. It launched alongside ASA v101.8 on 11 December 2026, and the same update carried day-one content for the separate ARK: Galaxy Wars purchase.
+No. It is a separate paid DLC that launched alongside ASA v101.8, and the same update carried day-one content for the separate ARK: Galaxy Wars purchase. For release-date and price source notes, see the [ARK Dragontopia release date and price guide](/guides/ark-survival-ascended/dragontopia-worth-it/).
 
 ## Related guides
 
+- [ARK Dragontopia Map: Five Regions & How to Explore](/guides/ark-survival-ascended/dragontopia-regions/)
 - [How to Tame the Qilin in ARK Dragontopia](/guides/ark-survival-ascended/qilin-taming/)
 - [Dragontopia Materials: Dragon Saddles and the Drake Claw](/guides/ark-survival-ascended/dragontopia-materials/)
 - [ARK Dragontopia Sap: Where to Get Sap & Tree Sap Tap](/guides/ark-survival-ascended/dragontopia-sap/)
@@ -145,7 +179,7 @@ No. It is a separate paid DLC. It launched alongside ASA v101.8 on 11 December 2
 
 ## Sources and verification note
 
-Creature list, official roles, v101.8 changes, Watchtower/Dragon Horn/skill-tree mechanics and the Drathorak unlock chain checked 2026-12-17 against Studio Wildcard's ASA v101.8 release notes on Steam (11 December 2026) and the ARK: Dragontopia DLC listing. Zuffin taming steps, foods and feeding counts are player-documented on Dododex (checked 2026-12-23); the two official Zuffin changes (v102.5 expanded spawns, v103.5 four-step colour sequence) come from Studio Wildcard's patch notes for those builds, and Community Crunch 536 is the source for the pocket-dragon description. Wildcard has not published spawn coordinates or creature stats, so this guide deliberately omits exact spawn points and stat numbers. Gameplay details can change with hotfixes — verify against the current build before relying on a specific step.
+Creature list, official roles, v101.8 changes, Watchtower/Dragon Horn/skill-tree mechanics and the Drathorak unlock chain checked 2026-12-17 and re-checked 2026-12-28 against Studio Wildcard's ASA v101.8 release notes on Steam and the ARK: Dragontopia DLC listing (app 4558490). Zuffin taming steps, foods and feeding counts are player-documented on Dododex (checked 2026-12-23); the two official Zuffin changes (v102.5 expanded spawns, v103.5 four-step colour sequence) come from Studio Wildcard's patch notes for those builds, and Community Crunch 536 is the source for the pocket-dragon description. Release-date metadata conflicts between the Steam announcement and the store field; see the [release date and price guide](/guides/ark-survival-ascended/dragontopia-worth-it/) for the source note. Wildcard has not published spawn coordinates or creature stats, so this guide deliberately omits exact spawn points and stat numbers. Gameplay details can change with hotfixes — verify against the current build before relying on a specific step.
 
 ## Image credits
 

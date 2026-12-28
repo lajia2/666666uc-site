@@ -10,16 +10,20 @@ cover: /images/covers/dragontopia-creatures.webp
 coverAlt: "ARK Dragontopia official screenshot of dragons flying between floating islands"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
 version: "ASA v103.5 (Dragontopia)"
-lastVerified: 2026-12-28
-lastmod: 2026-12-28
+lastVerified: 2026-12-26
+lastmod: 2026-12-26
 ---
 
 # ARK: Survival Ascended
 
-Guides for **ARK: Survival Ascended (ASA)**, the Unreal Engine 5 remake of ARK: Survival Evolved. Our ASA coverage focuses on the **Dragontopia** DLC (released 11 December 2026 with ASA v101.8): creature lists, taming methods and resource-gear changes, verified against Studio Wildcard's release notes rather than community guesswork.
+Guides for **ARK: Survival Ascended (ASA)**, the Unreal Engine 5 remake of ARK: Survival Evolved. Our ASA coverage focuses on the **Dragontopia** DLC (launched with ASA v101.8): creature lists, taming methods and resource-gear changes, verified against Studio Wildcard's release notes rather than community guesswork.
+
+## Start here
+- [ARK Dragontopia Map: Five Regions & How to Explore](/guides/ark-survival-ascended/dragontopia-regions/) — the five official regions, how Watchtowers link them, and why Wildcard has not published a coordinate map.
+- [ARK Dragontopia Release Date, Price & Is It Worth It?](/guides/ark-survival-ascended/dragontopia-worth-it/) — the verified official content list, the conflicting release-date metadata and the base-game requirement.
+- [ARK Dragontopia Dragons — All 12 Tames and Their Trials](/guides/ark-survival-ascended/dragontopia-creatures/) — all 12 creatures by official role, trial rules and the Zuffin minigames.
 
 ## Latest guides
-- [ARK Dragontopia Rare Flowers: 4 Spots & Best Harvester](/guides/ark-survival-ascended/dragontopia-rare-flowers/) — four creator-reported GPS spots, the Therizinosaurus harvesting setup and the patch lines that do not mention Rare Flowers.
 - [ARK Dragontopia Magmasaur Eggs: 3 Nest Spots & Farm](/guides/ark-survival-ascended/dragontopia-magmasaur-eggs/) — 63 game-file nest spots in six groups, the three creator waypoints and what patch 102.5 actually added.
 - [Where to Find ARK Dragontopia Loot Crates](/guides/ark-survival-ascended/dragontopia-loot-crates/) — outer-island stone-egg crates, the treasure bottle chain and two conflicting creator farm rankings.
 
@@ -31,7 +35,7 @@ Guides for **ARK: Survival Ascended (ASA)**, the Unreal Engine 5 remake of ARK: 
 - [ARK Winter Wonderland 2026 Spawn Commands & GFI Codes](/guides/ark-survival-ascended/winter-wonderland-spawn-commands/) — every Mistletoe, Coal, Gacha Claus, Abominable Snowman and Reindeer code on one page.
 - [ARK Dragontopia Sap: Where to Get Sap & Tree Sap Tap](/guides/ark-survival-ascended/dragontopia-sap/) — Crystal Cacti, the north-east trees, tap costs and the Sanctum node map.
 - [ARK Dragontopia Element: How to Get Element at Veins](/guides/ark-survival-ascended/dragontopia-element/) — Element Veins, the three-wave defence, Drathorak's drops and the Element vs Element Alchemy Crystal mix-up.
-- [All 12 Dragontopia Dragons and How to Tame Each One](/guides/ark-survival-ascended/dragontopia-creatures/) — the nine new creatures plus Umbra, Lumina and Gargantar, with official roles and unlock conditions.
+- [ARK Dragontopia Dragons — All 12 Tames and Their Trials](/guides/ark-survival-ascended/dragontopia-creatures/) — the nine new creatures plus Umbra, Lumina and Gargantar, with official roles and unlock conditions.
 - [How to Tame the Qilin in ARK Dragontopia](/guides/ark-survival-ascended/qilin-taming/) — the riding tame, step by step, with community-measured numbers clearly labelled.
 - [Dragontopia Materials: Dragon Saddles and the Drake Claw](/guides/ark-survival-ascended/dragontopia-materials/) — what v101.8 changed about existing dragon gear, and the map's new resource-linked systems.
 
