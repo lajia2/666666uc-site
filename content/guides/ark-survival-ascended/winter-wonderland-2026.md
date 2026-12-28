@@ -10,11 +10,11 @@ author: "666666UC"
 cover: /images/covers/winter-wonderland-2026.webp
 coverAlt: "ARK Winter Wonderland 2026 official key art by Studio Wildcard showing a festive airship in snowy skies"
 imageCredit: "Official event art via Studio Wildcard (Community Crunch 536)"
-lastVerified: 2026-12-24
-lastmod: 2026-12-24
+lastVerified: 2026-12-28
+lastmod: 2026-12-28
 platform: "PC"
 version: "ASA v103.5 (Winter Wonderland)"
-keywords: ["ark winter wonderland 2026", "raptor claus ark", "ark winter wonderland chibis", "how to be nice ark", "ark gacha claus", "ark coal farm", "jolly stone army ship", "ark winter wonderland colors", "ark winter wonderland gingerbread"]
+keywords: ["ark winter wonderland 2026", "when does ark winter wonderland end 2026", "raptor claus ark", "ark winter wonderland chibis", "how to be nice ark", "ark gacha claus", "ark coal farm", "jolly stone army ship", "ark winter wonderland colors", "ark winter wonderland gingerbread"]
 ---
 
 # ARK Winter Wonderland 2026: Raptor Claus, Jolly Stone Ship & Best Coal Farm
@@ -189,6 +189,14 @@ How they work, per the same player sources (Wildcard publishes no walkthrough):
 
 The 2026 list also adds peppermint and gingerbread weapons (Peppermint Hatchet and Pickaxe, Gingerbread Sword, Peppermint Shield, Gingerbread Shotgun and Rifle), Owl, Gacha and Hesperornis cookie lamps, a Reindeer Costume and a Cookies emote. Returning from last year: the Gingerbread Structure Tileset, Chair, Bench, Table, Storagebox, Tribe Tower, Hot Cocoa Beer Barrel and Peppermint Rug.
 
+## When does Winter Wonderland 2026 end, and what happens after January 11?
+
+**Winter Wonderland 2026 ends on January 11, 2027 on Official Servers**, according to Studio Wildcard's Community Crunch 536 (19 December 2026), which set the event window at December 22, 2026 to January 11, 2027. **Wildcard has not announced a specific UTC or ET start/end hour**, so treat the date as the boundary and watch your own server's state rather than assuming a cutoff time.
+
+What the developer has **not** published is a post-event handling statement: there is no official list of which event items, colours or spawned creatures persist after January 11, and no announced follow-up event in the sources checked. Do not turn a past-event habit into a 2026 rule. The safe reading is the one the official notes support — the rates, the Raptor Claus route, Gacha Claus and the festive palette belong to the event window. For single-player and private servers, the event is activated through mod **927090**, so the local window is controlled by that mod's activation; see the FAQ below on enabling it.
+
+Once the window closes, this page goes into low-cost maintenance rather than another round of event guides: the [ARK: Survival Ascended hub](/games/ark-survival-ascended/) carries the wider Dragontopia coverage, and the [spawn commands page](/guides/ark-survival-ascended/winter-wonderland-spawn-commands/) remains the reference for the event mod's documented codes. If Wildcard publishes a later notice that changes the end date or the handling of event items, that is the source to check.
+
 ## Mistakes to avoid
 
 - **Fighting an Abominable Snowman on foot early.** Its snowballs slow you and hit hard; use a big carnivore.
@@ -203,6 +211,10 @@ The 2026 list also adds peppermint and gingerbread weapons (Peppermint Hatchet a
 ### When does ARK Winter Wonderland 2026 start and end?
 
 It starts December 22, 2026 and ends January 11, 2027 on Official Servers. Studio Wildcard has not announced a specific UTC or ET start/end hour.
+
+### What happens when Winter Wonderland 2026 ends on January 11?
+
+Community Crunch 536 sets the end date at January 11, 2027 on Official Servers and gives no UTC or ET cutoff hour. Wildcard has not published a statement about which event items, colours or spawned creatures persist afterwards, so check the current official notes instead of assuming past-event behaviour. On a private server or in single player, the window is controlled by activating mod 927090.
 
 ### Why is Raptor Claus not dropping presents?
 
@@ -246,4 +258,4 @@ Craft the skins in the Smithy's holiday tab with Coal and Mistletoe. The nine 20
 
 ## Sources and verification note
 
-Re-checked 2026-12-24. The 2026 skin list (including the nine gingerbread crafting stations, cookie lamps and weapon skins), the 28-colour palette, the Super Nice / Super Naughty behaviour and Festive Dino Candy are **player-compiled** from [Output Lag's Winter Wonderland 2026 guide](https://outputlag.com/guides/ark-winter-wonderland-2026) (updated 20 December 2026, cross-checked against Community Crunch 536) and the [oplay.cc event mod notes](https://oplay.cc/ark/notes/mod-winter-wonderland); Wildcard has published no per-skin recipe list, no meter numbers and no colour table. Event dates, official server rates, the Jolly Stone Army Ship, Raptor Claus timing, the 2026 Chibi list and the official creature/item list were checked against **Studio Wildcard's Community Crunch 536 (December 19, 2026)** on survivetheark.com. The Gacha Claus feed rule is quoted from earlier official Wildcard event notes (Community Crunch 211, Winter Wonderland 4), which describe the same crystal mechanic. Drop amounts, the straight-line gift route, the Reindeer Rockarrot QTE, the Grouch trade, the Raptor Claus Letter, the Naughty/Nice meter and the per-source Chibi routes are **player-measured / community-reported** figures from past events, compiled by [Output Lag](https://outputlag.com/guides/ark-winter-wonderland-2026), [Dodoreaper](https://dodoreaper.com/ark-survival-ascended/wiki/dinos/reindeer), [oplay.cc](https://oplay.cc/ark/notes/mod-winter-wonderland), the GachaClaus wiki entry and ARK community guides; Wildcard has published no 2026 per-creature drop table. Jolly Stone Army Ship drop counts, the exact event start/end hour, any milk-and-cookies bonus and the number of Naughty/Nice tiers remain unconfirmed. Hotfixes and server settings change these numbers — verify on your own build. For the wider ASA line, see the [ARK: Survival Ascended hub](/games/ark-survival-ascended/), and for admin spawn codes see the [Winter Wonderland spawn commands list](/guides/ark-survival-ascended/winter-wonderland-spawn-commands/).
+Re-checked 2026-12-24 and 2026-12-28. The end-date section and its FAQ were added on 2026-12-28 from the same Community Crunch 536 date window; no post-event handling statement or cutoff hour has been published by Wildcard in the sources checked. The 2026 skin list (including the nine gingerbread crafting stations, cookie lamps and weapon skins), the 28-colour palette, the Super Nice / Super Naughty behaviour and Festive Dino Candy are **player-compiled** from [Output Lag's Winter Wonderland 2026 guide](https://outputlag.com/guides/ark-winter-wonderland-2026) (updated 20 December 2026, cross-checked against Community Crunch 536) and the [oplay.cc event mod notes](https://oplay.cc/ark/notes/mod-winter-wonderland); Wildcard has published no per-skin recipe list, no meter numbers and no colour table. Event dates, official server rates, the Jolly Stone Army Ship, Raptor Claus timing, the 2026 Chibi list and the official creature/item list were checked against **Studio Wildcard's Community Crunch 536 (December 19, 2026)** on survivetheark.com. The Gacha Claus feed rule is quoted from earlier official Wildcard event notes (Community Crunch 211, Winter Wonderland 4), which describe the same crystal mechanic. Drop amounts, the straight-line gift route, the Reindeer Rockarrot QTE, the Grouch trade, the Raptor Claus Letter, the Naughty/Nice meter and the per-source Chibi routes are **player-measured / community-reported** figures from past events, compiled by [Output Lag](https://outputlag.com/guides/ark-winter-wonderland-2026), [Dodoreaper](https://dodoreaper.com/ark-survival-ascended/wiki/dinos/reindeer), [oplay.cc](https://oplay.cc/ark/notes/mod-winter-wonderland), the GachaClaus wiki entry and ARK community guides; Wildcard has published no 2026 per-creature drop table. Jolly Stone Army Ship drop counts, the exact event start/end hour, any milk-and-cookies bonus and the number of Naughty/Nice tiers remain unconfirmed. Hotfixes and server settings change these numbers — verify on your own build. For the wider ASA line, see the [ARK: Survival Ascended hub](/games/ark-survival-ascended/), and for admin spawn codes see the [Winter Wonderland spawn commands list](/guides/ark-survival-ascended/winter-wonderland-spawn-commands/).

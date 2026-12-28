@@ -10,7 +10,8 @@ author: "666666UC"
 cover: /images/covers/dragontopia-watchtowers.webp
 coverAlt: "ARK Dragontopia official screenshot of floating islands connected across the sky"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
-lastVerified: 2026-12-22
+lastVerified: 2026-12-28
+lastmod: 2026-12-28
 platform: "PC"
 version: "ASA v103.5 (Dragontopia)"
 ---
@@ -53,6 +54,19 @@ The route to the map's endgame explicitly includes the towers. Wildcard's instru
 
 This is the reason to light towers even if you already fly confidently between islands: they are not only a convenience unlock but a stated precondition for the endgame.
 
+## The 22 December Splinterstone change and the cheaper unlock
+
+Two later official changes sit on top of the launch notes, and both affect how you plan around a tower:
+
+| Change | What was reported | Layer |
+|---|---|---|
+| Splinterstone tower moved (22 December 2026) | The tower at roughly 14.7, 57.9 moved to about 15.0, 54.7; PvE building near it became disabled, and structures there take 12× damage in PvP | Official announcement, read via third-party reporting (ark2.com / gamesomg) — verify against the official aerial map before building |
+| Watchtower unlock cost cut in v103.5 (18 December 2026) | The Alchemy Crystal cost to unlock a Watchtower fell from 100 to 50 | Studio Wildcard's v103.5 patch notes |
+
+The practical consequence is a **no-build zone**: the [best base locations guide](/guides/ark-survival-ascended/dragontopia-base-locations/) records the same 22 December move as a reason to avoid building at Splinterstone, and the [Winter Wonderland 2026 guide](/guides/ark-survival-ascended/winter-wonderland-2026/) lists it among its mistakes to avoid. If you built there before 22 December, check the current state of your structures before assuming the old coordinates still apply.
+
+Because the Splinterstone announcement is read here through third-party reporting rather than the developer's original post, treat the coordinate pair and the 12× figure as reported values and go back to the official notice for a build decision. **This does not change the section below**: one tower's relocation is not the same thing as a published count or coordinate list for all towers, and Wildcard still has not released either. Community maps with numbered towers remain community-sourced.
+
 ## What is not published
 
 Wildcard has **not** released a tower count, a coordinate list, a required lighting order, a per-region breakdown, or any numbers for the wind currents. Treat any exact tower locations or route maps as player-made data, not official values. This guide deliberately omits them rather than guessing.
@@ -73,6 +87,10 @@ For general traversal the notes describe relighting towers as the way to connect
 
 Studio Wildcard has not published a count or a map of their locations. Any numbered list you find is community-sourced.
 
+### Why is the Dragontopia map not showing up, or a watchtower not on it?
+
+The official notes describe rekindling runic Watchtowers to link islands and awaken wind currents and updrafts; they do not publish a tower map, a tower count or a lighting order, so an empty or incomplete map is not something Wildcard documents as a bug with an official fix. Check that you are on a current build — v103.5 cut the unlock cost from 100 to 50 Alchemy Crystals and v102.5 changed other Dragontopia systems — and confirm the tower has actually been rekindled before treating it as an activated recovery point. Community tower maps are player-made, not official values. For the region layout, see the [regions overview](/guides/ark-survival-ascended/dragontopia-regions/).
+
 ### Can I fast travel with the wind currents?
 
 The notes call them rushing wind currents and updrafts for aerial runs. They are described as traversal routes between islands, not as a fast-travel menu.
@@ -86,7 +104,7 @@ The notes call them rushing wind currents and updrafts for aerial runs. They are
 
 ## Sources and verification note
 
-Checked 2026-12-18 against Studio Wildcard's official "ARK: Dragontopia and ARK Galaxy Wars available now!" announcement and the ASA v101.8 release notes dated 10 December 2026 on Steam. Quotes and mechanics above are the developer's own wording. No tower count, coordinate, or stat is presented because the developer has not published one. Hotfixes can change behaviour — verify against the current build before relying on a specific step.
+Checked 2026-12-18 and re-checked 2026-12-28 against Studio Wildcard's official "ARK: Dragontopia and ARK Galaxy Wars available now!" announcement and the ASA v101.8 release notes dated 10 December 2026 on Steam. Quotes and mechanics above are the developer's own wording. The v103.5 notes (18 December 2026) supply the 100 → 50 Alchemy Crystal unlock change. The 22 December 2026 Splinterstone relocation (14.7, 57.9 → 15.0, 54.7, PvE no-build, 12× PvP structure damage) was read via third-party reporting on ark2.com and gamesomg and is labelled as reported; verify against Wildcard's original announcement and aerial map before relying on it. No full tower count, coordinate list, lighting order or wind-current stat is presented because the developer has not published one. Hotfixes can change behaviour — verify against the current build before relying on a specific step.
 
 ## Image credits
 

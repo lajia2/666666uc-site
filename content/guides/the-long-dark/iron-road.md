@@ -10,7 +10,8 @@ author: "666666UC"
 cover: /images/covers/tld-iron-road.webp
 coverAlt: "The Long Dark: Iron Road official screenshot of the restored prototype steam train crossing a snow-covered wooden trestle bridge in the mountains"
 imageCredit: "Screenshot via Steam storefront (The Long Dark: Iron Road, Hinterland Studio)"
-lastVerified: 2026-12-24
+lastVerified: 2026-12-28
+lastmod: 2026-12-28
 platform: "PC / Mac / Linux (Early Access)"
 version: "2.61 (8 December 2026)"
 keywords: ["the long dark iron road", "iron road dlc", "the long dark iron road release date", "the long dark iron road map", "the long dark iron road ps5 xbox", "cauldron island the long dark"]
@@ -93,6 +94,25 @@ Hinterland's 2.61 hotfix was aimed at Iron Road and includes close to 100 bug fi
 - **A rebalanced Anna Island:** another loot and resource pass, new Points of Interest, and a visual pass on interiors and exteriors; Great Bear gear is being replaced with Cauldron-specific versions.
 - **Train fixes:** on-screen control prompts, the Train Status keybind (T), corrected camera behaviour while riding, and fixes for brake shoes and track obstacles.
 
+## The church, other landmarks and what is actually published
+
+Searches for "Iron Road church" and "where to go after the church" usually point at a landmark players spotted in Early Access footage. **Hinterland has not published** a church location, a church quest step, or a "where to go after the church" route in the store text and the Steam announcements checked for this page. Rather than turn a video landmark into an official map waypoint, here is what the developer does document about the current map:
+
+| Published landmark or fact | What Hinterland's own text says |
+|---|---|
+| Cauldron Island | A flooded volcanic caldera, the setting of Iron Road |
+| Anna Island | The first of five planned islands and the only one playable at launch |
+| Port Remnant | A named location on Anna Island's roughly 30 km of railway |
+| Desolation Point | Where the Fulmar waits for existing Survival saves |
+| Track network | About 30 km now, with more than 100 km planned across five islands |
+| Second island | Planned for the first quarter of 2027, per the December 2026 developer diary |
+
+If a community map marks a church or a route beyond that list, treat it as **player-reported**, not as a developer-published objective. The roadmap itself is described by Hinterland as aspirational, so later islands and their landmarks can change before release. For what the 2.61 build already changed, see the section below; for the base-game regions, see [The Long Dark best starting regions](/guides/the-long-dark/best-starting-regions/).
+
+### Is Iron Road on Epic Games Store?
+
+The Steam store page lists Windows, macOS and Linux only, and the launch and update announcements are Steam announcements. **Hinterland has not announced** an Epic Games Store release or an Epic Games Store date. The same caution applies to consoles: Steam lists no console versions, and the PS5, Switch and Xbox timing reported in launch coverage (second half of 2027) is reported, not an announced release date.
+
 ## Is Iron Road worth buying now?
 
 | If you… | Verdict |
@@ -134,6 +154,14 @@ No. Hinterland says the train is designed for Cauldron Island only, while other 
 
 Launch coverage reported that existing Survival saves stay compatible and you do not need to start a new game — the Fulmar waits at Desolation Point. Early Access builds change often, so back up a save you care about before installing.
 
+### Where is the church in Iron Road, and where do you go after it?
+
+Hinterland has not published a church location or a follow-up route for it in the store page or the Steam announcements we checked. The published early-game landmarks are Anna Island, Port Remnant and Desolation Point, with the second island planned for Q1 2027. A church waypoint on a community map is player-reported.
+
+### Is Iron Road coming to Epic Games?
+
+No Epic Games Store release has been announced. The current listing is Steam Early Access for PC, Mac and Linux; console timing in launch coverage is reported, not announced.
+
 ## Sources and verification note
 
-Checked 2026-12-24 against Hinterland's own text: the **The Long Dark: Iron Road** Steam store page (Early Access Q&A, "About This Content", the current Early Access build description, system requirements and platforms: Windows, macOS, Linux) and the Steam announcements **"IRON ROAD – Launch Details for Tuesday, October 27th"** (26 October 2026: launch time, $24.99 and the $29.99 / $34.99 price steps), **"AVAILABLE NOW! THE LONG DARK: IRON ROAD Early Access DLC"** (27 October 2026), **"THE LONG DARK – IRON ROAD Updated to Version 2.61"** and the **December 2026 Dev Diary** (both 8 December 2026: the 2.61 changes, the ~100 fixes and the second island in Q1 2027). The review percentage and the discounted price at the time of check come from Steam's store summary; the PlayStation/Xbox/Switch timing comes from launch coverage and is reported, not an announced release date. Hinterland calls the roadmap aspirational, so treat future features as plans. For base-game survival basics, see the [The Long Dark guides hub](/games/the-long-dark/) and [The Long Dark best starting regions](/guides/the-long-dark/best-starting-regions/).
+Checked 2026-12-24 and re-checked 2026-12-28 against Hinterland's own text: the **The Long Dark: Iron Road** Steam store page (Early Access Q&A, "About This Content", the current Early Access build description, system requirements and platforms: Windows, macOS, Linux) and the Steam announcements **"IRON ROAD – Launch Details for Tuesday, October 27th"** (26 October 2026: launch time, $24.99 and the $29.99 / $34.99 price steps), **"AVAILABLE NOW! THE LONG DARK: IRON ROAD Early Access DLC"** (27 October 2026), **"THE LONG DARK – IRON ROAD Updated to Version 2.61"** and the **December 2026 Dev Diary** (both 8 December 2026: the 2.61 changes, the ~100 fixes and the second island in Q1 2027). The review percentage and the discounted price at the time of check come from Steam's store summary; the PlayStation/Xbox/Switch timing comes from launch coverage and is reported, not an announced release date. Hinterland calls the roadmap aspirational, so treat future features as plans. For base-game survival basics, see the [The Long Dark guides hub](/games/the-long-dark/) and [The Long Dark best starting regions](/guides/the-long-dark/best-starting-regions/).
