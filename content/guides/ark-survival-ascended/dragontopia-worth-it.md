@@ -2,8 +2,8 @@
 title: "ARK Dragontopia Release Date, Price & Is It Worth It?"
 description: "ARK Dragontopia release date, price and value: what the official announcement and v101.8 notes verify, the content list, and what is not published."
 date: 2026-12-20
-lastVerified: 2026-12-28
-lastmod: 2026-12-28
+lastVerified: 2026-12-29
+lastmod: 2026-12-29
 draft: false
 games: ["ARK: Survival Ascended"]
 game: "ARK: Survival Ascended"
@@ -12,7 +12,7 @@ categories: ["Guides"]
 tags: ["Dragontopia", "Worth It", "DLC Value", "Buying Guide"]
 author: "666666UC"
 cover: /images/covers/dragontopia-worth-it.webp
-coverAlt: "ARK Dragontopia official screenshot of a glowing crystalline sanctuary with dragons flying"
+coverAlt: "Official ARK art of a tall blue crystalline spire with armored figures floating around it against a night sky"
 imageCredit: "Screenshot via Steam storefront (ARK: Dragontopia, Studio Wildcard)"
 platform: "PC"
 version: "ASA v103.5 (Dragontopia)"
@@ -72,6 +72,43 @@ Reading the content list against play style, three groups get the most from it:
 
 For a side-by-side with the other DLC released alongside it, see the [Galaxy Wars vs Dragontopia comparison](/guides/ark-survival-ascended/galaxy-wars-vs-dragontopia/).
 
+## December 2026 winter sale: the base-game price gap and player reviews
+
+**The value calculation changed in December 2026 because Steam discounted the required base game by 75% while leaving the Dragontopia expansion at full price.** Checked on the US Steam store on 29 December 2026:
+
+| Item | US Steam price (29 Dec 2026) | Discount | Source layer |
+|---|---|---|---|
+| ARK: Survival Ascended (base game, required) | **$11.24** (was $44.99) | **-75%** in the Steam Winter Sale (18 Dec 2026 – 5 Jan 2027) | Official Steam store / appdetails 2399830 |
+| ARK: Dragontopia (expansion) | **$29.99** | **0%** — no winter sale discount shown on app 4558490 | Official Steam store / appdetails 4558490 |
+| Both together | **$41.23** | Only $3.76 below the base game's $44.99 list price | Calculated from the two official prices above |
+
+That is the price inversion buyers are running into: at the sale price, the **undiscounted DLC costs 2.67× the discounted base game**. If you own neither, buying both during the sale still lands near the base game's normal price, so the expansion is the larger part of the spend — not a cheap add-on. Regional prices and sale windows differ, so verify your own store listing before buying.
+
+Two December promotions are worth separating from the Steam price:
+
+- **Xbox Free Play Days (17–20 December 2026)** gave eligible Game Pass Ultimate, Premium and Essential subscribers a free window on **the base game**, not the Dragontopia DLC. That window has closed, and it never included the expansion — so it is not a reason to buy the DLC now or to expect it free later.
+- **Winter Wonderland 2026 (22 December 2026 – 11 January 2027 on Official Servers)** is a live event window with official 2x–5x rates and the new Jolly Stone Army Ship in Dragontopia's void; see the [Winter Wonderland 2026 guide](/guides/ark-survival-ascended/winter-wonderland-2026/). It adds event activity rather than changing what the DLC costs.
+
+{{< figure src="/images/screenshots/dragontopia-worth-it/3.webp" alt="Official ARK art of a tall blue crystalline spire with armored figures floating around it against a night sky" caption="Official promotional art for the skyworld expansion; a full-price DLC on the US Steam store during the December 2026 base-game sale." >}}
+
+Player reviews are the other half of the value decision, and both products sit in **Mixed** territory on Steam as checked on 29 December 2026:
+
+| Product | Steam review summary (29 Dec 2026) | What it means for a buyer |
+|---|---|---|
+| ARK: Survival Ascended | **60% positive of 62,042 English reviews** (Mixed); recent 30 days **58% of 2,598** | Long-running Mixed reception, not a recent turnaround |
+| ARK: Dragontopia | **48% positive of 484 reviews** (Mixed) | Under half of early DLC reviewers recommend it, on a much smaller sample |
+
+English-language complaints in the surrounding coverage cluster around taming difficulty, balance, stability and whether the DLC justifies its price. Treat those as community sentiment rather than official figures, and weigh them against the official content list above.
+
+**The practical decision table:**
+
+| Your situation | Reading |
+|---|---|
+| Already own ASA and want the five-region skyworld, 12 dragons and airships | The content list is broad; the $29.99 outlay is the only new spend, and Winter Wonderland adds a live event until 11 January |
+| New to ARK and eyeing the $11.24 base game | Try the base game first at the sale price before adding a $29.99 expansion for a survival grind you may not enjoy |
+| Waiting for a Dragontopia discount | No US Steam discount was active on 29 December 2026; check the store page again after the Winter Sale ends on 5 January 2027 |
+| Comparing with the other expansion | Galaxy Wars is listed at $19.99 in the [comparison guide](/guides/ark-survival-ascended/galaxy-wars-vs-dragontopia/); verify both current prices before choosing |
+
 ## What Wildcard has not published
 
 Wildcard has not published playtime estimates, difficulty ratings, stat values, drop rates or a quantified "amount of content." Any hours-per-dollar figure is a community estimate, not an official value. This guide presents the content list as written and leaves quantification out.
@@ -88,7 +125,15 @@ Studio Wildcard's "available now" announcement and the ASA v101.8 release notes 
 
 ### How much does ARK Dragontopia cost?
 
-The price varies by region and promotion, so this guide does not quote a fixed figure. Check the official Steam listing for your region's current price, and remember the base game ARK: Survival Ascended is required separately.
+On the US Steam store checked 29 December 2026, ARK: Dragontopia is **$29.99 with no active discount**, while the required base game ARK: Survival Ascended is **$11.24 (down 75% from $44.99)** in the Steam Winter Sale running 18 December 2026 – 5 January 2027. Regional prices and promotions differ, so check your own Steam listing; the base game is required separately.
+
+### Was Dragontopia discounted in the 2026 Steam Winter Sale?
+
+Not on the US Steam store as checked on 29 December 2026: app 4558490 showed **0% discount at $29.99**, while the base game (app 2399830) was **-75% at $11.24**. Sales can change, so re-check the store page before buying.
+
+### Did Xbox Free Play Days include Dragontopia?
+
+No. The 17–20 December 2026 Xbox Free Play Days window covered **the base game only** for eligible Game Pass Ultimate, Premium and Essential subscribers; the Dragontopia expansion was not included, and the window has ended.
 
 ### Do you need ARK: Survival Ascended to play Dragontopia?
 
@@ -111,8 +156,10 @@ Yes — a floating-island skyworld with five named regions, from the Elder Tree 
 
 ## Sources and verification note
 
-Checked 2026-12-20 and re-checked 2026-12-28 against Studio Wildcard's official ARK: Dragontopia Steam store description (app 4558490), the "ARK: Dragontopia and ARK Galaxy Wars available now!" announcement and the ASA v101.8 / v103.5 release notes on Steam. The base-game requirement, content list, region names and boss details are taken from the developer's own text. The 10 December 2026 announcement date and the store's 3 July 2026 release-date field are reported as conflicting official metadata rather than silently reconciled; no fixed regional price is presented. Hotfixes can change behaviour — verify against the current build.
+Checked 2026-12-20, re-checked 2026-12-28 and re-checked 2026-12-29 against Studio Wildcard's official ARK: Dragontopia Steam store description (app 4558490), the "ARK: Dragontopia and ARK Galaxy Wars available now!" announcement and the ASA v101.8 / v103.5 release notes on Steam. The base-game requirement, content list, region names and boss details are taken from the developer's own text. The 10 December 2026 announcement date and the store's release-date field (listed as 3 July 2026 on 28 December and 4 July 2026 on 29 December) are reported as conflicting official metadata rather than silently reconciled.
+
+The December 2026 price, discount and Steam review figures were checked on 29 December 2026 from the US Steam store pages and appdetails for **ARK: Survival Ascended (app 2399830)** and **ARK: Dragontopia (app 4558490)**; they are US-store snapshots, not global fixed prices. The 18 December 2026 – 5 January 2027 Steam Winter Sale window and the 17–20 December 2026 Xbox Free Play Days base-game-only scope are reported from the store and contemporary coverage ([InvenGlobal summary via atewin](https://atewin.com/entertainment/2568)); Wildcard's Community Crunch 536 sets the Winter Wonderland 2026 window at 22 December 2026 – 11 January 2027. Mixed-review complaint themes are community sentiment, not official developer statements. Hotfixes, store regions and promotions can change these figures — verify against the current build and store listing.
 
 ## Image credits
 
-Cover and in-article screenshots: Steam storefront, ARK: Dragontopia (Studio Wildcard). Official game screenshots; all rights to their respective owners.
+Cover and in-article screenshots: Steam storefront, ARK: Dragontopia (Studio Wildcard). Official game screenshots and promotional art; all rights to their respective owners.
