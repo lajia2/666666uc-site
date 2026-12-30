@@ -86,7 +86,7 @@ Yes, temporarily. The Wiki states the shield renders the Cyclops invulnerable to
 
 ## Related guides
 
-- [Where to Find the Cyclops Sonar Blueprint](/guides/subnautica/cyclops-sonar-blueprint/)
+- [Subnautica Cyclops Sonar Blueprint: Where to Find It](/guides/subnautica/cyclops-sonar-blueprint/)
 - [Where to Find the Cyclops Depth Module MK1](/guides/subnautica/cyclops-depth-module-mk1/)
 - [Where to Get Cyclops Hull and Engine Fragments](/guides/subnautica/cyclops-prawn-fragments/)
 - [Leviathan Locations and Safe Routes](/guides/subnautica/leviathan-safe-routes/)

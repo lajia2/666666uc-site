@@ -92,7 +92,7 @@ No. The module requires the Cyclops Upgrade Fabricator in the submarine's engine
 ## Related guides
 
 - [Where to Get Cyclops Hull and Engine Fragments](/guides/subnautica/cyclops-prawn-fragments/)
-- [Where Is the Cyclops Shield Generator](/guides/subnautica/cyclops-shield-generator/)
+- [Where to Get the Cyclops Shield Generator](/guides/subnautica/cyclops-shield-generator/)
 - [Where to Find the Cyclops Depth Module MK1](/guides/subnautica/cyclops-depth-module-mk1/)
 - [All Fragment Locations Guide](/guides/subnautica/all-fragment-locations/)
 - [Subnautica Hub](/games/subnautica/)

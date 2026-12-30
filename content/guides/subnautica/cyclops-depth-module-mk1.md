@@ -88,8 +88,8 @@ Grand Reef Wreck if you also want the Sonar Upgrade blueprint; Dunes Wreck if yo
 ## Related guides
 
 - [Where to Get Cyclops Hull and Engine Fragments](/guides/subnautica/cyclops-prawn-fragments/)
-- [Where to Find the Cyclops Sonar Blueprint](/guides/subnautica/cyclops-sonar-blueprint/)
-- [Where to Find the Cyclops Shield Generator](/guides/subnautica/cyclops-shield-generator/)
+- [Subnautica Cyclops Sonar Blueprint: Where to Find It](/guides/subnautica/cyclops-sonar-blueprint/)
+- [Where to Get the Cyclops Shield Generator](/guides/subnautica/cyclops-shield-generator/)
 - [All Fragment Locations Guide](/guides/subnautica/all-fragment-locations/)
 - [Wreck Locations Guide](/guides/subnautica/wreck-locations/)
 - [Subnautica Hub](/games/subnautica/)

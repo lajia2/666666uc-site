@@ -105,7 +105,7 @@ No. Prawn Suit and Drill Arm fragments are reachable with a basic Seamoth; the C
 - [All Fragment Locations Guide](/guides/subnautica/all-fragment-locations/)
 - [Cyclops vs Prawn Suit](/guides/subnautica/cyclops-vs-prawn/)
 - [Subnautica Cyclops Sonar Blueprint: Where to Find It](/guides/subnautica/cyclops-sonar-blueprint/)
-- [Where to Find the Cyclops Shield Generator](/guides/subnautica/cyclops-shield-generator/)
+- [Where to Get the Cyclops Shield Generator](/guides/subnautica/cyclops-shield-generator/)
 - [Subnautica Hub](/games/subnautica/)
 
 ## Sources and verification note
