@@ -6,7 +6,7 @@ draft: false
 categories: ["Resources"]
 ---
 
-**Last updated:** December 24, 2026
+**Last updated:** December 30, 2026
 
 666666UC documents older and overlooked games that mainstream sites stopped covering properly. This page sets out who writes our guides, which sources we trust, and how we handle mistakes. It applies to every guide, checklist and tool page on the site.
 
@@ -40,6 +40,10 @@ Older games still change. Every guide shows a **Verified** date in its header, a
 ## Corrections
 
 If a guide has a wrong fact, an outdated version note or a broken link, email [contact@666666uc.com](mailto:contact@666666uc.com) with the page URL and the detail you believe is wrong. We check the source before changing anything, then update the page and note the correction. See [Contact](/resources/contact/) for what to include.
+
+## How We Use Research and Writing Tools
+
+Drafts and source checks may be prepared with the help of research and writing tools, then reviewed by the 666666UC Editorial Team against the official sources and community references cited in each guide before publication. Tools do not decide our conclusions, and no page goes live without a factual and readability check. When a guide is revised for a new game version, we state what changed rather than refreshing the date alone.
 
 ## Advertising Independence
 
