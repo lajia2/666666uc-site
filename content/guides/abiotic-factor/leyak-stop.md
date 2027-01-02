@@ -1,4 +1,5 @@
 ---
+
 title: "Abiotic Factor Leyak: Stop It With X-Ray Tower or Lamp"
 description: "How to stop the Leyak in Abiotic Factor: stare it down to make it vanish, then use the X-Ray Lamp or X-Ray Tower to banish it and farm Leyak Essence safely."
 date: 2026-12-21
@@ -10,14 +11,19 @@ author: "666666UC"
 cover: /images/covers/abiotic-leyak-stop.webp
 coverAlt: "Abiotic Factor purple anomaly chamber with glowing energy ring"
 imageCredit: "Screenshot via Steam storefront (Abiotic Factor, Deep Field Games)"
-lastVerified: 2026-12-21
+lastVerified: 2026-12-31
+lastmod: 2026-12-31
 platform: "PC"
 version: "current build"
+uniqueInfo: "31 December 2026 verification pass adding a three-response decision table (stare, X-Ray Lamp, X-Ray Tower) and a second visually verified official Steam screenshot, while keeping recipe numbers unclaimed."
 ---
+
 
 **The Leyak in Abiotic Factor is stopped in two steps: hold your gaze on it to make it vanish, then use an X-Ray Lamp or X-Ray Tower to banish it for good — and harvest Leyak Essence.** Players searching "abiotic factor leyak stop" usually get stuck on which device to use; this guide separates the two and says when each is worth building.
 
 {{< figure src="/images/screenshots/abiotic-leyak-stop/1.webp" alt="Abiotic Factor purple energy ring inside an anomaly chamber" caption="The Leyak is a Cascade Laboratories threat — an anomaly that hunts you while you work." >}}
+
+{{< figure src="/images/screenshots/abiotic-leyak-stop/2.webp" alt="Hazmat-suited researcher beside a glowing orange tree in a colorful alien cavern" caption="Official Abiotic Factor environment screenshot showing a hazmat-suited researcher beside a glowing orange tree in an alien cavern." >}}
 
 ## Step one: stare it down
 
@@ -74,6 +80,18 @@ Banish the Leyak with the X-Ray Lamp or Tower, then collect the essence it drops
 ### Can you kill the Leyak with weapons?
 
 The documented counter is staring + X-Ray, not conventional weapons. Treat it as an anomaly to banish, not a creature to shoot.
+
+## 31 December 2026 response decision table
+
+Verified **31 December 2026** against the community walkthrough cited above. The split below is about *where you are when the Leyak appears*, which is the part most "how to stop Leyak" answers leave out:
+
+| Situation | Response | Follow-up |
+|---|---|---|
+| Surprised in a Cascade Laboratories corridor | Hold direct eye contact for a few seconds until it vanishes | It retreats, not gone — move to cover or your base before it returns |
+| Away from base with no tower nearby | Carry and use the **X-Ray Lamp** | Banish on the spot and collect Leyak Essence if safe |
+| Working at your main base | Rely on the built **X-Ray Tower** | Set-and-forget base defence; keeps the Essence route repeatable |
+
+**Deliberately not claimed:** exact banish duration, essence yield and the X-Ray Lamp component list are not stated here because the sources checked do not agree across builds. Read the in-game crafting menu for the current recipe rather than trusting a fixed number.
 
 ## Related guides
 

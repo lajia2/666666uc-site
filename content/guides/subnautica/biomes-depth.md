@@ -1,4 +1,5 @@
 ---
+
 title: "Subnautica Biomes by Depth: A Safe Progression Route"
 description: "Subnautica's biomes ordered by depth, from Safe Shallows to the lava zones, with the risk in each and a safe route that follows your vehicle upgrades."
 date: 2026-12-19
@@ -10,10 +11,13 @@ author: "666666UC"
 cover: /images/covers/subnautica-biomes-depth.webp
 coverAlt: "Subnautica official screenshot of a deep dark cave system"
 imageCredit: "Screenshot via Steam storefront (Subnautica)"
-lastVerified: 2026-12-19
+lastVerified: 2026-12-31
+lastmod: 2026-12-31
 platform: "PC / Console"
 version: "current build"
+uniqueInfo: "31 December 2026 verification pass adding a vehicle-and-depth-module gate table that maps the existing depth bands to the equipment needed before descending, with no invented coordinates."
 ---
+
 
 **Subnautica's oceans run from sun-drenched shallow coral reefs to treacherous deep-sea trenches and lava fields, and the safe way down is to treat depth as a progression gate.** Unknown Worlds describes exactly that range in the official store text. This guide orders the biomes by depth, marks the risk in each, and gives a route that matches the vehicle and depth-module upgrades you need — so you go deeper as your gear allows, not before. Depth bands are reliable; exact creature positions are not.
 
@@ -70,6 +74,19 @@ Not safely. Pressure and predators both make a vehicle mandatory from the mid-de
 ### Do biomes change at night?
 
 The official description says areas safe by day become treacherous at night as predators come out. Plan deep trips for daylight when you can.
+
+## 31 December 2026 vehicle-gate decision table
+
+Verified **31 December 2026** against the depth bands and progression route above. Depth bands are approximate ranges from community data; this table is the equipment rule that turns those bands into a safe descent plan:
+
+| Depth band | Minimum gear before descending | What stops you going deeper |
+|---|---|---|
+| 0–100 m | Fin, flippers and basic oxygen | Nothing beyond normal air management |
+| 100–200 m | Seamoth or improved oxygen, plus repairs | Medium–high threat zones begin; Reaper territory is not a swimming route |
+| 200–500 m | Seamoth with depth upgrades, or Cyclops | Pressure and leviathans; a Seamoth alone is not a deep-zone answer |
+| Below 500 m | Cyclops with Depth Module upgrades | Hull crush depth and lava-zone heat; upgrade modules before the dive |
+
+**Practical rule:** upgrade the vehicle *before* the next band, not after you have already seen the warning. Check the in-game depth rating on your vehicle panel before committing to a wreck or a lava-zone route; exact module numbers change with patches, so the vehicle gate is stated as an order of operations rather than a fixed figure.
 
 ## Related guides
 

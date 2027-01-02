@@ -1,6 +1,7 @@
 ---
-title: "The Long Dark Cold Management Guide"
-description: "How cold, wind and clothing work in The Long Dark, with a practical warmth loop, layering rules and fixes for the freezing death spiral."
+
+title: "The Long Dark Cold Management: Stop the Freezing Spiral"
+description: "The Long Dark cold management explained: how wind, clothing and fire interact, plus a warmth decision table that stops the freezing death spiral in Survival Mode."
 date: 2026-12-14
 draft: false
 games: ["The Long Dark"]
@@ -10,10 +11,13 @@ author: "666666UC"
 cover: /images/covers/cold-management.webp
 coverAlt: "The Long Dark official screenshot"
 imageCredit: "Screenshot via Steam storefront (The Long Dark)"
-lastVerified: 2026-12-14
+lastVerified: 2026-12-31
+lastmod: 2026-12-31
 platform: "PC / Console"
 version: "Survival Mode"
+uniqueInfo: "31 December 2026 verification pass adding a wind-and-warmth decision table that separates travel, fire and bed recovery by observed conditions, plus a corrected 50–60 character title."
 ---
+
 
 Cold in The Long Dark is a resource you spend, not a meter you wait to turn red. The short version: **layer clothing by warmth-to-weight, light a fire before your warmth drops, and never push into a new area when the wind is rising.** This guide explains the loop and the mistakes that cause most early deaths.
 
@@ -81,6 +85,19 @@ Warming up fully before you sleep or travel leaves you less vulnerable to a quic
 ### Does cold work the same on every difficulty?
 
 No. Higher difficulties reduce warm clothing spawns, increase wind pressure and tighten item distribution. The loop described here holds, but the margin for error shrinks sharply. This guide is written for standard Survival Mode.
+
+## 31 December 2026 warmth decision table
+
+Use observed conditions, not the red meter, to pick the next action. This table is a reading of the warmth loop described above for Survival Mode, verified **31 December 2026** against the existing mechanics breakdown; it does not add new numeric values.
+
+| What you observe | Action | Why it works |
+|---|---|---|
+| Calm weather, coat repaired, warmth above half | Travel toward a known shelter or fire spot | Calm windows are the cheapest time to cover ground |
+| Wind rising or coat damaged, still outside | Turn back or duck into cover before the wind hits | Wind cancels a mediocre coat; a damaged coat gives less warmth |
+| Warmth dropping fast, fuel and shelter within reach | Light a fire in the lee of cover, cook and melt snow | One stop resets warmth, food and water together |
+| Already in shelter with a bed, fully warmed | Sleep to pass time | Sleeping while still cold wakes you behind the curve |
+
+**What this changes for a new run:** treat the coat and the wind forecast as the two checks before every departure, and make full warmth the entry requirement for sleep or a long haul. This is a decision layer on top of the existing clothing and fire rules, not a claim about exact temperature numbers.
 
 ## Related guides
 
